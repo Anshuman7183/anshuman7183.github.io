@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anshuman Nayak</title>
+<meta name="claude:search" content="Interactive 3D portfolio website of Anshuman Nayak, a computer science graduate working across growth, operations and AI. As visitors scroll, 1,080 blocks rebuild themselves into a name, a sphere, cube and arrow, project icons, charts, a sorting line, a shrinking cube, career steps and a thank-you. Visitors can preview five projects, switch companies, send a sample request, re-rank a shortlist and regroup customers. Dark opening, light project pages, orange close. Also known as a personal site, developer portfolio or online CV.">
+<meta name="description" content="Anshuman Nayak designs and builds AI tools, automations and growth systems for business teams. Projects, experience and contact.">
+<meta property="og:title" content="Anshuman Nayak">
+<meta property="og:description" content="I turn messy work into systems that run.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anshuman7183.github.io/">
+<meta property="og:image" content="https://anshuman7183.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anshuman's name built from 3D blocks">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://anshuman7183.github.io/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;900&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#17111d;--paper:#f1edea;--orange:#ff5a36;--cobalt:#2743f0;--soft:#5c5361}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--ink)}
+body{margin:0;color:var(--ink);font:17px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:900;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(32px,4.2vw,56px)}h2{font-size:clamp(32px,3.6vw,50px)}h3{font-size:24px;font-weight:700;letter-spacing:0}
+p{margin:0}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.txt,.tag{position:relative;z-index:2}
+
+#bar{position:fixed;z-index:5;inset:0 0 auto;display:flex;align-items:center;gap:4px;background:var(--ink);color:#fff;padding:6px max(5vw,16px);font-weight:500;font-size:15px;white-space:nowrap;border-bottom:1px solid #3a3144}
+#bar a{text-decoration:none;padding:0 14px;min-height:44px;display:flex;align-items:center;border-radius:10px}
+#bar a:hover{background:#332a3d}#bar a:first-child{font:900 19px "Red Hat Display",sans-serif;margin-right:auto;margin-left:-14px}
+#bar a[aria-current]{background:#fff;color:var(--ink)}
+#prog{position:absolute;left:0;right:0;bottom:-2px;height:3px;background:var(--orange);transform:scaleX(0);transform-origin:0 0}
+
+section{background:var(--paper);padding:104px max(5vw,20px) 72px;min-height:118vh;min-height:118svh;display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.txt{display:grid;gap:16px;justify-items:start;max-width:600px}
+.right .txt{grid-column:2;justify-self:end}
+.lead{font-size:20px;line-height:1.45}
+.which{font-weight:700;color:#c2340f}
+.which+h2{font-size:clamp(29px,2.8vw,42px)}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;font:700 17px "Red Hat Text",sans-serif;text-decoration:none;background:var(--ink);color:#fff;border:0;cursor:pointer}
+.btn:hover{text-decoration:underline;text-underline-offset:4px}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.dark{background:var(--ink);color:#fff}
+.dark .btn{background:var(--orange);color:var(--ink)}.dark .btn.ghost{background:transparent;color:#fff}
+#top,#how,#more,#say{grid-template-columns:minmax(0,1fr);align-items:end;padding-bottom:clamp(28px,5vh,52px)}
+#top,#say{min-height:100vh;min-height:100svh}#how,#more{min-height:106svh}
+#top .txt,#say .txt{max-width:1080px;width:100%;margin-inline:auto;justify-items:center;text-align:center;gap:18px}
+#top .lead,#say .lead{max-width:680px}#top .lead{color:#d9d2de}
+.row{justify-content:inherit}#top .row,#say .row{justify-content:center}
+.strip{margin:clamp(6px,2vh,20px) 0 0;width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 28px;border-top:1px solid #4a4055;padding-top:18px;text-align:left;font-size:15px;line-height:1.4}
+.strip dt{color:#b5abbd}.strip dd{margin:2px 0 0;font-weight:700}
+.nm{display:none}
+
+#about .txt{grid-column:1/-1;max-width:1080px;width:100%;margin-inline:auto;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(56px,9vw,130px);align-items:center}
+#about{min-height:100vh;min-height:100svh}#face{width:100%;height:auto;display:block;border-radius:6px;transition:opacity .8s}.veil:not(.flat) #face{opacity:0;transition-duration:.2s}
+.me{display:grid;gap:16px}.me .lead{color:#fff;font-size:22px}.me p{color:#d9d2de}
+
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;background:var(--paper);color:var(--ink);padding:clamp(16px,3vh,40px) max(5vw,20px);overflow:auto}
+dialog[open]{display:grid;gap:clamp(14px,2.6vh,30px);align-content:safe center}
+#qclose{position:absolute;top:18px;right:max(5vw,20px);min-height:44px}
+#quick header{display:flex;gap:24px;align-items:center;padding-right:120px}#quick header img{width:112px;height:112px;border-radius:14px;flex:none}#quick header p{max-width:62ch;margin-top:6px}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:24px clamp(24px,4vw,60px);border-top:2px solid var(--ink);padding-top:20px}
+.cols ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:13px}.cols li{display:grid;gap:1px}.cols a{font-weight:700}.cols span{font-size:16px;line-height:1.45;color:var(--soft)}
+#bar button{border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:0 14px;min-height:44px;border-radius:10px}#bar button:hover{background:#332a3d}
+
+#how .txt,#more .txt{max-width:none;width:100%;gap:26px}
+.steps{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(28px,5vw,80px);text-align:center}
+.steps>div{display:grid;gap:8px;justify-items:center;align-content:start}
+.steps h3{font-size:28px;font-weight:900}.steps p{max-width:38ch}
+#how h2,#more h2{justify-self:center;text-align:center}
+.eg{border-top:1px solid #4a4055;padding-top:20px;max-width:920px;justify-self:center;text-align:center;color:#d9d2de}.eg strong{color:#fff}
+#more .steps a{display:inline-flex;min-height:44px;align-items:center;font-weight:700}
+
+#menu{list-style:none;margin:6px 0 0;padding:0;width:100%}
+#menu li{border-top:1px solid #cbc2bb}#menu li:last-child{border-bottom:1px solid #cbc2bb}
+#menu a{display:grid;gap:1px;padding:13px 16px;text-decoration:none;transition:background .25s,color .25s}
+#menu strong{font:900 21px/1.25 "Red Hat Display",sans-serif}#menu span{font-size:16px;color:var(--soft);transition:color .25s}
+#menu a.on{background:var(--ink);color:#fff}#menu a.on span{color:#d9d2de}
+
+.big{font:900 clamp(48px,5.4vw,78px)/1 "Red Hat Display",sans-serif;letter-spacing:-.03em}
+.facts{margin:0;display:grid;gap:10px}
+.facts div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px}
+.facts dt{font-weight:700}.facts dd{margin:0}
+.made{font-size:16px;color:var(--soft)}.small{font-size:15px;color:var(--soft)}
+.card{background:#fff;border-radius:14px;padding:4px 18px;width:100%;margin:0;list-style:none}
+.card li{padding:10px 0;display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:0 12px;align-items:center}.card li+li{border-top:1px solid #e2dcd7}
+.card i{width:18px;height:18px;border-radius:5px}.card span{grid-column:2/-1;font-size:15px;color:var(--soft)}
+.stats{margin:0;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stats dt{font-size:15px}.stats dd{margin:0;font:900 clamp(24px,2.6vw,34px)/1.15 "Red Hat Display",sans-serif}
+.try{display:flex;flex-wrap:wrap;gap:8px}
+.try button{min-height:46px;padding:0 16px;border-radius:12px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 15px "Red Hat Text",sans-serif;cursor:pointer}
+.try button:hover{background:#ded6d0}.try button[aria-pressed=true]{background:var(--ink);color:#fff}
+#out{background:#fff;border-radius:14px;padding:14px 18px;width:100%;display:grid;gap:8px}
+#out q{font-weight:700;font-size:18px}
+#out dl{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 12px}
+#out dt{font-size:14px;color:var(--soft)}#out dd{margin:0;font-weight:700;font-size:15px;line-height:1.3}
+.tag{position:fixed;left:0;top:0;z-index:2;font-weight:700;font-size:15px;color:#fff;background:var(--ink);padding:4px 10px;border-radius:8px;opacity:0;pointer-events:none;white-space:nowrap}
+
+.how{width:100%}.how summary{cursor:pointer;font-weight:700;min-height:44px;display:inline-flex;align-items:center;gap:10px;list-style:none}
+summary::-webkit-details-marker{display:none}
+.how summary::before,.open::before{content:"+";flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font:700 20px/1 "Red Hat Text",sans-serif;box-shadow:inset 0 0 0 2px currentColor}
+.how[open] summary::before,[open]>summary .open::before{content:"\2212"}
+.how summary:hover,summary:hover .open{text-decoration:underline;text-underline-offset:4px}
+.how ol{margin:6px 0 12px;padding-left:22px;display:grid;gap:7px}.how p{font-size:16px}
+
+#work{align-items:start;padding-block:112px}
+#work .txt{gap:0;max-width:640px;width:100%}#work h2{margin-bottom:10px}#work>.txt>.lead{color:#d9d2de;margin-bottom:34px}
+.line{position:relative;width:100%;padding-left:34px}.line::before{content:"";position:absolute;left:8px;top:12px;bottom:0;width:2px;background:#5d5468}
+.job{position:relative;padding:0 0 40px;width:100%}
+.job::before{content:"";position:absolute;left:-34px;top:4px;width:18px;height:18px;border-radius:6px;background:var(--ink);border:3px solid #a79db0}
+.job[open]::before{background:var(--orange);border-color:var(--orange)}
+.job summary{cursor:pointer;list-style:none;display:grid;gap:6px;justify-items:start}
+.job small{font-size:15px;font-weight:500;color:#b5abbd}.job .lead{font-size:18px;color:#e6e0ea}
+.job b{font-weight:700;color:#ff8a6c}
+.open{display:inline-flex;align-items:center;gap:10px;font-weight:700;min-height:44px}
+.job.main h3{font-size:clamp(28px,3vw,38px);font-weight:900;line-height:1.08}
+.full{display:grid;gap:20px;padding-top:12px}.full h4{margin:0 0 4px;font:700 18px/1.3 "Red Hat Text",sans-serif}
+.full p,.full ul{margin:0;color:#e6e0ea}.full ul{padding-left:20px;display:grid;gap:5px}
+.full .rel{background:#2a2233;border-radius:14px;padding:14px 18px;font-size:16px}
+.job.plain{padding-bottom:34px;display:grid;gap:6px}
+.kit{display:grid;gap:12px;width:100%;border-top:1px solid #4a4055;padding-top:28px}
+
+#say{background:var(--orange)}#say .btn.ghost{color:var(--ink)}
+.mail{font:900 clamp(20px,3.6vw,44px)/1.15 "Red Hat Display",sans-serif;overflow-wrap:anywhere;letter-spacing:-.02em}
+.foot{font-size:15px}
+
+@media(max-width:820px){
+ section{grid-template-columns:minmax(0,1fr);padding:0 20px 48px;align-items:start;min-height:0}
+ #top,#how,#more,#say{min-height:0;align-items:start}
+ .txt,.right .txt{grid-column:1;justify-self:stretch;max-width:none;margin-top:52vh;margin-top:52svh;padding-top:20px}
+ #top .txt,#say .txt{margin-inline:0;max-width:none}
+ #about .txt{grid-template-columns:minmax(0,1fr);margin-top:0;gap:52px;padding-top:112px}#about{min-height:0;padding-bottom:64px}#face{width:min(250px,64vw);justify-self:center}
+ .cols{grid-template-columns:minmax(0,1fr)}dialog[open]{align-content:start}#quick header{padding:56px 0 0;gap:16px;align-items:start}#quick header img{width:84px;height:84px}
+ #bar .qk{display:none}
+ #work{padding-block:0 60px}.line{padding-left:28px}.job::before{left:-28px}
+ .steps{grid-template-columns:minmax(0,1fr)}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #bar{font-size:14px;gap:0;padding:4px 12px}#bar a{padding:0 9px}#bar a:first-child{margin-left:-6px;font-size:17px}
+ @media(max-width:400px){#bar{padding-inline:8px;font-size:13px}#bar a{padding:0 6px}#bar a:first-child{font-size:15px;margin-left:0}}
+ #out dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.flat #gl,.flat .tag,.flat .d3{display:none}.flat .txt{margin-top:0}.flat section{min-height:0!important;padding-block:80px}.flat #top{padding-top:130px}.flat .nm{display:block}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#menu a,#menu span{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav id="bar" aria-label="Main"><a href="#top">Anshuman</a><button type="button" class="qk" data-quick>30-second view</button><a href="#projects">Projects</a><a href="#work">Experience</a><a href="resume.pdf">Resume</a><a href="#say">Contact</a><i id="prog" aria-hidden="true"></i></nav>
+
+<main>
+<section id="top" class="dark"><div class="txt">
+  <h1><span class="nm">Anshuman Nayak</span> I turn messy work into systems that run</h1>
+  <p class="lead">Computer Science graduate working across growth, operations and AI. I find what slows a business down, then design, build and launch the solution.</p>
+  <div class="row"><a class="btn" href="#projects">Explore my projects</a><button class="btn ghost" type="button" data-quick>30-second view</button></div>
+  <dl class="strip"><div><dt>Current role</dt><dd>Founder's Office Intern, CityFurnish (YC W19)</dd></div><div><dt>Previous role</dt><dd>Software Engineer Intern, Tata Consultancy Services</dd></div><div><dt>Open to</dt><dd>Founder's Office, growth, GTM and AI roles</dd></div><div><dt>Available</dt><dd>Full time from January 2027</dd></div></dl>
+</div></section>
+
+<section id="about" class="dark"><div class="txt">
+  <img id="face" src="photo.jpg" width="760" height="760" alt="Anshuman Nayak in a charcoal suit and navy tie">
+  <div class="me"><h2>About me</h2>
+  <p class="lead">I work where business and engineering meet. I can speak with a customer, find the pattern in the data, and build the fix myself.</p>
+  <p>At CityFurnish, I work in the Founder's Office on growth, AI and operations. Before that, I built and tested software at Tata Consultancy Services.</p>
+  <p>Outside work, you'll find me at the gym or watching a documentary.</p></div>
+</div></section>
+
+<section id="how" class="dark"><div class="txt">
+  <h2>How I deliver</h2>
+  <div class="steps">
+    <div><h3>Diagnose</h3><p>I combine customer conversations, hands-on product testing and data analysis to isolate the root cause.</p></div>
+    <div><h3>Build</h3><p>I design the leanest solution that works, from workflow automation to full-stack AI applications.</p></div>
+    <div><h3>Scale</h3><p>I launch, measure adoption, and refine through structured experiments.</p></div></div>
+  <p class="eg"><strong>In practice:</strong> at CityFurnish, I led a segmented AutoPay adoption campaign, with tailored messaging for five customer segments and conversion tracking from launch.</p>
+</div></section>
+
+<section id="projects"><div class="txt">
+  <h2>Selected projects</h2>
+  <p class="lead">Five projects I designed and built. Choose one to go straight to it, or keep scrolling.</p>
+  <ol id="menu">
+    <li><a href="#find"><strong>Typewise Findability Engine</strong><span>Measures which companies AI assistants recommend</span></a></li>
+    <li><a href="#sort"><strong>AI Request Triage</strong><span>Routes every business request to the right owner</span></a></li>
+    <li><a href="#pick"><strong>BUYWISE</strong><span>Turns a shopping need into a ranked shortlist</span></a></li>
+    <li><a href="#shrink"><strong>EdgeVision Benchmark</strong><span>Makes an AI model smaller and faster</span></a></li>
+    <li><a href="#group"><strong>Customer Segmentation Platform</strong><span>Finds customer groups inside raw sales data</span></a></li></ol>
+</div></section>
+
+<section id="find"><div class="txt">
+  <p class="which">Project 1 of 5: AI market research</p>
+  <h2>Typewise Findability Engine</h2>
+  <p class="lead">When a buyer asks ChatGPT or Google which software to choose, which companies get named? This research tool measures it.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>Buyers now rely on AI for recommendations, and most companies can't see whether they appear.</dd></div><div><dt>Approach</dt><dd>Ran 20 buyer questions across 6 search and AI platforms, then analysed all 120 answers.</dd></div><div><dt>Outcome</dt><dd>Identified 16 prioritised growth opportunities for Typewise, a customer service AI company.</dd></div></dl>
+  <div class="try" role="group" aria-label="Choose a company" id="cos"></div>
+  <div aria-live="polite"><div class="big" id="coN">81 of 120</div><p id="coT">answers named Zendesk.</p></div>
+  <p class="small"><span class="d3">Each stack is one answer. The tall ones named the company you chose. </span>An independent study from July 2026.</p>
+  <details class="how"><summary>How it works</summary><ol><li>I wrote 20 questions a buyer would really ask.</li><li>Each one went, word for word, to Google, ChatGPT, Gemini, Perplexity, Claude and Copilot, giving 120 answers.</li><li>Python scripts standardise the company names and count who appears, where, and with which sources.</li><li>The gaps are scored and matched to content Typewise has already published, which produces a ranked action plan.</li></ol><p>Every number can be rebuilt from the saved answers, and 308 automated tests check the data and calculations. It's one snapshot, not a market-share estimate.</p></details>
+  <p class="made">Built with Python, pandas and Streamlit.</p>
+  <a class="btn" href="https://github.com/Anshuman7183/Typewise-Findability-Engine">View on GitHub</a>
+</div></section>
+
+<section id="sort" class="right"><div class="txt">
+  <p class="which">Project 2 of 5: workflow automation</p>
+  <h2>AI Request Triage</h2>
+  <p class="lead">An automated front desk for business requests. It reads each message, then assigns an owner, a priority and a deadline.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>AI steps can fail quietly, and important requests get lost.</dd></div><div><dt>Approach</dt><dd>Combined AI classification with fixed business rules, plus a human fallback when the AI fails.</dd></div><div><dt>Outcome</dt><dd>Handled all 10 test requests correctly, including when the AI was unavailable.</dd></div></dl>
+  <div class="try" role="group" aria-label="Send a sample request" id="try"></div>
+  <div id="out" aria-live="polite"></div>
+  <p class="small">Choose a message to send it through. This is a simplified demo with sample requests.</p>
+  <details class="how"><summary>How it works</summary><ol><li>Each request is validated on arrival. If key details are missing, it's returned straight away.</li><li>Basic personal details are redacted, and duplicate requests are caught.</li><li>Gemini classifies the request into a fixed format. A broken reply gets one repair attempt.</li><li>Written rules, not the AI, decide the owner, priority and deadline.</li><li>The result is saved in Supabase, logged in Google Sheets, and sent through Slack and Gmail.</li></ol><p>If Gemini is down or over its limit, the request goes to a person. The test set has 7 valid requests and 3 broken ones.</p></details>
+  <p class="made">Built with n8n, Gemini, Supabase and Python.</p>
+  <a class="btn" href="https://github.com/Anshuman7183/AI-Workflowops-Triage-System">View on GitHub</a>
+</div></section>
+
+<section id="pick"><div class="txt">
+  <p class="which">Project 3 of 5: AI product</p>
+  <h2>BUYWISE shopping assistant</h2>
+  <p class="lead">Describe what you need in plain words, and get a ranked shortlist with clear reasons and trade-offs.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>Generic "best product" lists ignore your budget and priorities.</dd></div><div><dt>Approach</dt><dd>Built a full-stack AI assistant that turns a request into a budget, a purpose and a ranking.</dd></div></dl>
+  <div class="try" role="group" aria-label="What matters most" id="pri"></div>
+  <ol class="card" id="list" aria-live="polite"></ol>
+  <p class="small">Choose what matters most and watch the ranking change. This is a simplified demo with sample laptops.</p>
+  <details class="how"><summary>How it works</summary><ol><li>You describe what you need in your own words.</li><li>The assistant converts it into a budget, a purpose and priorities.</li><li>It gathers products, removes duplicates and ranks what fits. Missing details stay visible.</li><li>You can compare the finalists and ask follow-up questions.</li></ol><p>The website and server share one set of data rules, and more than 250 automated tests cover both. It's a working prototype that runs on sample products.</p></details>
+  <p class="made">Built with TypeScript, React, Node.js, LangGraph and Gemini.</p>
+  <a class="btn" href="https://github.com/Anshuman7183/BUYWISE">View on GitHub</a>
+</div></section>
+
+<section id="shrink" class="right"><div class="txt">
+  <p class="which">Project 4 of 5: machine learning</p>
+  <h2>EdgeVision Benchmark</h2>
+  <p class="lead">How far can you compress an AI model before it loses accuracy? I trained one and tested it.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>AI models must be small and fast to run on everyday devices.</dd></div><div><dt>Approach</dt><dd>Trained an image classifier, then benchmarked a faster version and a compressed one.</dd></div><div><dt>Outcome</dt><dd>Reduced model size by 73% with almost no loss in accuracy.</dd></div></dl>
+  <div class="try" role="group" aria-label="Choose a version" id="vers"></div>
+  <div aria-live="polite" style="width:100%"><dl class="stats" id="ev"></dl></div>
+  <p class="small"><span class="d3">The outline shows the original size. </span>Typical time for one image on a CPU. Accuracy on 1,000 test images.</p>
+  <details class="how"><summary>How it works</summary><ol><li>I trained a small image classifier in PyTorch on the public CIFAR-10 dataset.</li><li>I exported it to ONNX, a faster format, and verified that it gave the same answers.</li><li>I compressed it from 32-bit to 8-bit numbers.</li><li>I timed all three versions on the same CPU.</li></ol><p>The compressed version is the smallest, but the ONNX version is the fastest. I also served the model through NVIDIA Triton in Docker and found that running it directly was quicker for one small model.</p></details>
+  <p class="made">Built with PyTorch, ONNX Runtime, NVIDIA Triton, Docker and GitHub Actions.</p>
+  <a class="btn" href="https://github.com/Anshuman7183/EdgeVision-Benchmark">View on GitHub</a>
+</div></section>
+
+<section id="group"><div class="txt">
+  <p class="which">Project 5 of 5: data science</p>
+  <h2>Customer Segmentation Platform</h2>
+  <p class="lead">Upload a sales file, and it finds the natural customer groups hidden inside.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>Raw sales data doesn't show which customers are loyal, leaving or high value.</dd></div><div><dt>Approach</dt><dd>Built a tool that runs three grouping methods and scores each one automatically.</dd></div><div><dt>Outcome</dt><dd>The method with the best score put almost everyone in one group, so I compare usefulness as well as score.</dd></div></dl>
+  <div class="try" role="group" aria-label="Choose a grouping method" id="ways"></div>
+  <div aria-live="polite" style="width:100%"><ul class="card" id="grp"></ul></div>
+  <p class="small"><span class="d3">Each block stands for about 4 real, anonymous customers. </span>The number on each button is its score, out of 1.</p>
+  <details class="how"><summary>How it works</summary><ol><li>It reads and cleans a sales file. I used 541,909 rows from a UK online shop, a public dataset.</li><li>For each customer, it calculates days since the last order, items bought and total spend.</li><li>It runs KMeans, DBSCAN and Agglomerative clustering on those three measures.</li><li>It scores how clearly the groups separate, then charts them.</li></ol><p>DBSCAN scored highest because it only pulled out 30 unusual customers. KMeans scored lower but separated 1,102 people who had stopped buying, which a business can act on.</p></details>
+  <p class="made">Built with Python, FastAPI, scikit-learn and pandas.</p>
+  <a class="btn" href="https://github.com/Anshuman7183/Automl-clustering-intelligence-platform">View on GitHub</a>
+</div></section>
+
+<section id="more"><div class="txt">
+  <h2>More projects</h2>
+  <div class="steps">
+    <div><h3>PDF chatbot</h3><p>Answers questions from any PDF. The AI runs on your own computer, so the file stays private.</p><p class="small">Python, LangChain, ChromaDB, Ollama</p><a href="https://github.com/Anshuman7183/RAG-AI-chatbot">View the chatbot</a></div>
+    <div><h3>Movie recommender</h3><p>Recommends five similar films from about 4,800, and compares five rating-prediction models.</p><p class="small">Python, scikit-learn, XGBoost, Streamlit</p><a href="https://github.com/Anshuman7183/Recommendation-system-">View the recommender</a></div>
+    <div><h3>Hotel booking tests</h3><p>Automates a full guest booking on a practice hotel site, with a screenshot of any failed step.</p><p class="small">TypeScript, Playwright, Cucumber</p><a href="https://github.com/Anshuman7183/ARP-Testing">View the tests</a></div></div>
+</div></section>
+
+<section id="work" class="dark"><div class="txt">
+  <h2>Experience</h2>
+  <p class="lead">Business and engineering roles, most recent first.</p>
+  <div class="line">
+    <details class="job main" open><summary><small>Aug to Dec 2026, Gurugram</small><h3>Founder's Office Intern, CityFurnish</h3><p class="lead">Owned projects across growth, customer automation, AI quality and founder support at a Y Combinator-backed furniture rental company.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>Growth campaigns</h4><p>Led referral, repeat-order and AutoPay campaigns across WhatsApp, push and email. Segmented customers by barrier to adoption, tailored messaging for each segment and tracked conversion after launch.</p></div><div><h4>Customer lifecycle automation</h4><p>Managed and optimised automated CRM journeys covering onboarding, payments, referrals, extensions, cancellations and collections, including a redesign of early overdue-payment communication.</p></div><div><h4>Partner sourcing tool</h4><p>Built a lead-sourcing system with Google Sheets, Apps Script and AI coding tools, replacing manual research with an outreach-ready partner database.</p></div><div><h4>Customer experience and AI quality</h4><p>Conducted customer interviews and end-to-end product testing to identify friction. Audited AI chatbot and voice agent conversations, and refined scripts to improve accuracy and handovers.</p></div><div><h4>Founder's Office</h4><p>Delivered data reports, vendor evaluations and cross-functional problem analysis to support founder decisions.</p></div><p><strong>Tools:</strong> SagePilot, GA4, Metabase, Google Sheets, Apps Script, Claude</p></div></details>
+    <details class="job"><summary><small>Sep to Nov 2026, alongside CityFurnish</small><h3>Sales Development Representative, DNote Arka</h3><p class="lead">Outbound sales development for an AI workspace built for startups.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>Account research</h4><p>Identified and prioritised target accounts, and mapped decision-makers to likely use cases.</p></div><div><h4>Outreach</h4><p>Supported outbound prospecting, captured customer requirements and managed follow-ups.</p></div></div></details>
+    <details class="job"><summary><small>Apr to Jun 2026</small><h3>Software Engineer Intern, Tata Consultancy Services</h3><p class="lead">AI application development and test automation for web apps and APIs.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>AI development</h4><p>Developed a retrieval-augmented (RAG) career assistant with LangChain, ChromaDB, Ollama and FastAPI that grounds its answers in source documents.</p></div><div><h4>Test automation</h4><ul><li>Automated end-to-end browser tests with TypeScript, Playwright and Cucumber.</li><li>Validated REST APIs and performed regression testing.</li><li>Reproduced defects and tracked them to resolution in Jira.</li></ul></div></div></details>
+    <details class="job"><summary><small>Sep to Dec 2024</small><h3>Software Engineer Intern, Solar Secure Solutions</h3><p class="lead">Full-stack development for an e-commerce platform.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>E-commerce features</h4><p>Developed authentication, product catalogue, cart, ordering and order-tracking features.</p></div><div><h4>Engineering</h4><p>Built server-side functionality and REST APIs with Python, Flask and SQL, with a JavaScript front end.</p></div></div></details>
+    <div class="job plain"><small>2022 to 2026</small><h3>B.Tech in Computer Science, VIT Bhopal University</h3><p>Tech Lead, Software Development Club.</p></div>
+  </div>
+  <div class="kit"><h3>Core skills</h3>
+    <p><strong>AI and automation:</strong> n8n, Gemini, LangChain, LangGraph, RAG, scikit-learn, Claude, Cursor</p>
+    <p><strong>Engineering:</strong> Python, TypeScript, JavaScript, SQL, React, Node.js, FastAPI, Flask, PostgreSQL</p>
+    <p><strong>Growth and analytics:</strong> CRM campaigns, customer segmentation, lead research, GA4, Metabase</p>
+    <p><strong>Quality:</strong> Playwright, Cucumber, Postman, Git, Jira</p></div>
+</div></section>
+
+<section id="say"><div class="txt">
+  <h2><span class="nm">Thank you for visiting.</span> Let's build something together</h2>
+  <p class="lead">I'm available full time from January 2027 for Founder's Office, growth, GTM and AI roles, and I'm open to relocating.</p>
+  <a class="mail" href="mailto:anshuman.nayak7183@gmail.com">anshuman.nayak7183@gmail.com</a>
+  <div class="row" style="justify-content:center"><button class="btn" id="copy" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/anshuman-anand-nayak-083761202/">LinkedIn</a><a class="btn" href="https://github.com/Anshuman7183">GitHub</a><a class="btn ghost" href="#top">Back to top</a></div>
+  <p class="foot d3">Every shape on this site is made from the same 1,080 blocks.</p>
+</div></section>
+
+<dialog id="quick" aria-labelledby="qname">
+  <button type="button" class="btn ghost" id="qclose">Close</button>
+  <header><img src="photo.jpg" width="760" height="760" alt=""><div><h2 id="qname">Anshuman Nayak</h2><p>Computer Science graduate working across growth, operations and AI. Available full time from January 2027 and open to relocating.</p></div></header>
+  <div class="cols">
+    <div><h3>Experience</h3><ul>
+      <li><strong>Founder's Office Intern, CityFurnish (YC W19)</strong><span>Aug to Dec 2026. Growth campaigns, CRM automation and AI quality.</span></li>
+      <li><strong>Sales Development Representative, DNote Arka</strong><span>Sep to Nov 2026. Account research and B2B outreach.</span></li>
+      <li><strong>Software Engineer Intern, TCS</strong><span>Apr to Jun 2026. RAG assistant and test automation.</span></li>
+      <li><strong>Software Engineer Intern, Solar Secure</strong><span>Sep to Dec 2024. Full-stack e-commerce development.</span></li></ul></div>
+    <div><h3>Top projects</h3><ul>
+      <li><a href="https://github.com/Anshuman7183/Typewise-Findability-Engine">Typewise Findability Engine</a><span>Analysed 120 AI and search answers to find 16 growth opportunities.</span></li>
+      <li><a href="https://github.com/Anshuman7183/AI-Workflowops-Triage-System">AI Request Triage</a><span>Routes business requests with AI, fixed rules and a human fallback.</span></li>
+      <li><a href="https://github.com/Anshuman7183/BUYWISE">BUYWISE</a><span>Full-stack AI shopping assistant with 250+ automated tests.</span></li></ul></div>
+    <div><h3>Skills</h3><ul>
+      <li><strong>Growth and analytics</strong><span>CRM campaigns, segmentation, SQL, GA4, Metabase</span></li>
+      <li><strong>AI and automation</strong><span>LangChain, LangGraph, RAG, Gemini, n8n</span></li>
+      <li><strong>Engineering</strong><span>Python, TypeScript, React, Node.js, FastAPI</span></li>
+      <li><strong>Education</strong><span>B.Tech in Computer Science, VIT Bhopal, 2026</span></li></ul></div>
+  </div>
+  <div class="row"><a class="btn" href="resume.pdf">Resume</a><a class="btn" href="mailto:anshuman.nayak7183@gmail.com">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/anshuman-anand-nayak-083761202/">LinkedIn</a><a class="btn ghost" href="https://github.com/Anshuman7183">GitHub</a></div>
+</dialog>
+</main>
+
+<script src="three.min.js"></script>
+<script>
+{
+/* ---------- the request demo: works with or without 3D ---------- */
+const $=i=>document.getElementById(i);
+const asks=[
+ {b:'Price question',q:'Can you share pricing for 40 people?',r:['Sales enquiry','Medium','Sales team','Today']},
+ {b:'Login problem',q:"Our team can't log in since morning.",r:['Support issue','High','Support team','Within 2 hours']},
+ {b:'Unclear message',q:'Need this sorted by tomorrow.',r:['Not clear','Not set','A person checks','After review']}];
+const heads=['Type','Priority','Goes to','Reply by'];
+let sent={lane:0,t:9};
+$('try').innerHTML=asks.map((a,i)=>`<button id="ask${i}" type="button">${a.b}</button>`).join('');
+const ask=i=>{
+  asks.forEach((_,k)=>$('ask'+k).setAttribute('aria-pressed',k===i));
+  $('out').innerHTML=`<q>${asks[i].q}</q><dl>${heads.map((h,k)=>`<div><dt>${h}</dt><dd>${asks[i].r[k]}</dd></div>`).join('')}</dl>`;
+  sent={lane:i,t:0};
+};
+asks.forEach((_,i)=>$('ask'+i).addEventListener('click',()=>ask(i)));
+ask(0);
+
+/* a row of choices that redraws its section */
+const choose=(id,names,show)=>{const set=i=>{names.forEach((_,k)=>$(id+k).setAttribute('aria-pressed',k===i));show(i)};
+  $(id).innerHTML=names.map((n,i)=>`<button id="${id}${i}" type="button">${n}</button>`).join('');names.forEach((_,i)=>$(id+i).addEventListener('click',()=>set(i)));set(0)};
+/* mentions in 120 answers, counted from the study's data */
+const cos=[['Zendesk',81],['Intercom',80],['Salesforce',49],['Typewise',12]];let named120=81;
+choose('cos',cos.map(c=>c[0]),i=>{named120=cos[i][1];$('coN').textContent=named120+' of 120';$('coT').textContent=`answers named ${cos[i][0]}.`});
+/* made-up laptops; ranks[i] is the place of each one */
+const laps=[['Laptop A','#2743f0','₹58,000'],['Laptop B','#ff5227','₹46,000'],['Laptop C','#2a1c17','₹52,000']];
+const pris=[['Speed',[[0,'Fastest of the three, but costs the most.'],[2,'Quick enough for coding, and lighter.'],[1,'Fine for browsing and documents.']]],
+ ['Price',[[1,'Cheapest, but slower for heavy work.'],[2,'Costs a bit more for better battery.'],[0,'Powerful, but the most expensive.']]],
+ ['Battery',[[2,'Lasts a full day, with average speed.'],[1,'Lasts most of a day at a low price.'],[0,'Needs its charger by afternoon.']]]];
+let rank=[0,2,1];
+choose('pri',pris.map(p=>p[0]),i=>{pris[i][1].forEach(([p],k)=>rank[p]=k);$('list').innerHTML=pris[i][1].map(([p,why])=>`<li><i style="background:${laps[p][1]}"></i><strong>${laps[p][0]}</strong><strong>${laps[p][2]}</strong><span>${why}</span></li>`).join('')});
+/* measured results from the repo: size, median time per image, accuracy, cube edge */
+const vers=[['Compressed',['0.16 MB','0.20 ms','75.6%'],.641],['Faster format',['0.60 MB','0.07 ms','75.9%'],.996],['Original',['0.61 MB','0.46 ms','75.9%'],1]];let edge=.641;
+choose('vers',vers.map(v=>v[0]),i=>{edge=vers[i][2];$('ev').innerHTML=['Size','Time','Accuracy'].map((h,k)=>`<div><dt>${h}</dt><dd>${vers[i][1][k]}</dd></div>`).join('')});
+/* 1,080 customers from the project's public dataset: days since last order, spend, items, groups */
+const dot=['#2743f0','#ff5227','#2a1c17'];
+const ways=[['KMeans','0.60',[[0,'Recent buyers','3,259','Half ordered in the last 28 days.'],[1,'Gone quiet','1,102','Half haven\'t ordered for 240 days or more.'],[2,'Very big spenders','11','Found as two tiny groups.']]],
+ ['DBSCAN','0.89',[[0,'Almost everyone','4,342','One huge group, so it says very little.'],[2,'Unusual customers','30','Mostly very big spenders.']]],
+ ['Agglomerative','0.60',[[0,'Recent buyers','3,411','Half ordered in the last 30 days.'],[1,'Gone quiet','954','Half haven\'t ordered for 256 days or more.'],[2,'Very big spenders','7','Found as two tiny groups.']]]];let way=0;
+choose('ways',ways.map(w=>`${w[0]} ${w[1]}`),i=>{way=i;$('grp').innerHTML=ways[i][2].map(([c,n,k,why])=>`<li><i style="background:${dot[c]}"></i><strong>${n}</strong><strong>${k}</strong><span>${why}</span></li>`).join('')});
+/* the project list previews each project; it moves on by itself until someone takes over */
+const rows=[...document.querySelectorAll('#menu a')];let icon=0,held=false;
+const showIcon=i=>{icon=i;rows.forEach((r,k)=>r.classList.toggle('on',k===i))};
+rows.forEach((r,i)=>{['pointerenter','focus'].forEach(e=>r.addEventListener(e,()=>{held=true;showIcon(i)}));['pointerleave','blur'].forEach(e=>r.addEventListener(e,()=>{held=false}))});showIcon(0);
+$('copy').addEventListener('click',async()=>{let ok=true;try{await navigator.clipboard.writeText('anshuman.nayak7183@gmail.com')}catch{ok=false}$('copy').textContent=ok?'Copied':'Select the address to copy it';setTimeout(()=>{$('copy').textContent='Copy email'},2200)});
+const prog=()=>{$('prog').style.transform=`scaleX(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`};addEventListener('scroll',prog,{passive:true});prog();
+/* the one-screen version */
+const quick=$('quick');document.querySelectorAll('[data-quick]').forEach(b=>b.addEventListener('click',()=>{quick.showModal();quick.scrollTop=0}));
+$('qclose').addEventListener('click',()=>quick.close());if(location.hash==='#quick')quick.showModal();
+/* mark the current part of the page in the menu */
+{const part={projects:'projects',find:'projects',sort:'projects',pick:'projects',shrink:'projects',group:'projects',more:'projects',work:'work',say:'say'},links=[...document.querySelectorAll('#bar a[href^="#"]')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.getAttribute('href')==='#'+part[e.target.id]?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'))}),{rootMargin:'-50% 0px -49% 0px'});
+document.querySelectorAll('section').forEach(e=>spy.observe(e))}
+
+/* ---------- 3D ---------- */
+const N=1080; /* 120 answers x 9 blocks each */
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const small=()=>innerWidth<=820;
+const start=()=>{
+const T=THREE,cv=$('gl');
+const R=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true,powerPreference:'high-performance'});
+R.outputEncoding=T.sRGBEncoding;
+R.shadowMap.enabled=!small();R.shadowMap.type=T.PCFSoftShadowMap;
+const scene=new T.Scene(),cam=new T.PerspectiveCamera(30,1,1,120);cam.position.z=40;
+const VH=2*40*Math.tan(Math.PI/12);
+scene.add(new T.HemisphereLight(0xffffff,0xb9a7a0,.62));
+const key=new T.DirectionalLight(0xffffff,.62);key.position.set(-9,17,24);key.castShadow=true;
+Object.assign(key.shadow.camera,{left:-24,right:24,top:16,bottom:-16,near:1,far:70});key.shadow.mapSize.set(2048,2048);key.shadow.normalBias=.06;key.shadow.radius=3;
+scene.add(key);
+
+/* one rounded block, drawn 1,080 times */
+const block=(()=>{const h=.36,r=.1,s=new T.Shape();s.moveTo(-h+r,-h);s.lineTo(h-r,-h);s.quadraticCurveTo(h,-h,h,-h+r);s.lineTo(h,h-r);s.quadraticCurveTo(h,h,h-r,h);s.lineTo(-h+r,h);s.quadraticCurveTo(-h,h,-h,h-r);s.lineTo(-h,-h+r);s.quadraticCurveTo(-h,-h,-h+r,-h);
+  const g=new T.ExtrudeGeometry(s,{depth:.72,bevelEnabled:true,bevelThickness:.1,bevelSize:.1,bevelSegments:2,curveSegments:2});g.translate(0,0,-.36);return g})();
+const mat=new T.MeshStandardMaterial({roughness:.55,metalness:0});
+const mesh=new T.InstancedMesh(block,mat,N);mesh.castShadow=mesh.receiveShadow=true;mesh.frustumCulled=false;
+mesh.instanceColor=new T.InstancedBufferAttribute(new Float32Array(N*3),3);
+const G=new T.Group();G.add(mesh);scene.add(G);
+
+const C=h=>{const c=new T.Color(h).convertSRGBToLinear();return[c.r,c.g,c.b]};
+const col={cream:C('#fff4e6'),ink:C('#2a1c17'),cobalt:C('#2743f0'),sun:C('#ffc928'),pink:C('#ff9dc0'),orange:C('#ff5227'),sky:C('#5068f2'),blush:C('#ffc4d9'),grey:C('#5d5468'),white:C('#ffffff'),mist:C('#cfc8c2')};
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const rn=Array.from({length:N},()=>[rnd(),rnd(),rnd(),rnd()]);
+const K=12; /* x y z  sx sy sz  rx ry rz  r g b */
+const make=f=>{const a=new Float32Array(N*K);for(let i=0;i<N;i++)f(a,i*K,i);return a};
+const put=(a,o,x,y,z,sx,sy,sz,rx,ry,rz,c)=>{a[o]=x;a[o+1]=y;a[o+2]=z;a[o+3]=sx;a[o+4]=sy;a[o+5]=sz;a[o+6]=rx;a[o+7]=ry;a[o+8]=rz;a[o+9]=c[0];a[o+10]=c[1];a[o+11]=c[2]};
+const ease=t=>t<=0?0:t>=1?1:t*t*(3-2*t);
+
+/* letters as block maps */
+const L={A:'.XXXXX.|XXXXXXX|XX...XX|XX...XX|XXXXXXX|XXXXXXX|XX...XX|XX...XX|XX...XX',N:'XX...XX|XXX..XX|XXXX.XX|XXXXXXX|XX.XXXX|XX..XXX|XX...XX|XX...XX|XX...XX',S:'.XXXXXX|XXXXXXX|XX.....|XXXXXX.|XXXXXXX|.XXXXXX|.....XX|XXXXXXX|XXXXXX.',H:'XX...XX|XX...XX|XX...XX|XXXXXXX|XXXXXXX|XX...XX|XX...XX|XX...XX|XX...XX',U:'XX...XX|XX...XX|XX...XX|XX...XX|XX...XX|XX...XX|XX...XX|XXXXXXX|.XXXXX.',M:'XX...XX|XXX.XXX|XXXXXXX|XXXXXXX|XX.X.XX|XX...XX|XX...XX|XX...XX|XX...XX',I:'XXX|XXX|XXX|XXX|XXX|XXX|XXX|XXX|XXX',T:'XXXXXXX|XXXXXXX|..XXX..|..XXX..|..XXX..|..XXX..|..XXX..|..XXX..|..XXX..',K:'XX...XX|XX..XXX|XX.XXX.|XXXXX..|XXXX...|XXXXX..|XX.XXX.|XX..XXX|XX...XX',Y:'XX...XX|XX...XX|XXX.XXX|.XXXXX.|..XXX..|..XXX..|..XXX..|..XXX..|..XXX..',O:'.XXXXX.|XXXXXXX|XX...XX|XX...XX|XX...XX|XX...XX|XX...XX|XXXXXXX|.XXXXX.',' ':'...|...|...|...|...|...|...|...|...'};
+const words=(lines,sub,gap)=>{const p=[];let W=0;const H=lines.length*9+(lines.length-1)*2;
+  const w=lines.map(s=>[...s].reduce((n,c)=>n+L[c].indexOf('|')+gap,-gap));W=Math.max(...w);
+  lines.forEach((s,li)=>{let x=-w[li]/2;for(const c of s){const g=L[c].split('|');g.forEach((r,y)=>[...r].forEach((q,k)=>{if(q==='X')for(let a=0;a<sub;a++)for(let b=0;b<sub;b++)p.push([(x+k+(a+.5)/sub),H/2-(li*11+y+(b+.5)/sub)])}));x+=g[0].length+gap}});
+  return{p,W,H}};
+const nameSet=(lines,tint)=>{const{p,W,H}=words(lines,1,1.6),L3=Math.ceil(N/p.length);return{w:W+1,h:H+2,a:make((a,o,i)=>{const q=p[i%p.length],l=Math.floor(i/p.length),k=rn[i%p.length][0],deep=Math.min(l,2);put(a,o,q[0],q[1],1-deep,l>2?.8:1,l>2?.8:1,l>2?.8:1,0,0,0,l?tint[0]:k<.07?tint[1]:k<.13?tint[2]:tint[0])})}};
+const arrow=[];for(let x=-6;x<=5;x++)for(let y=-5;y<=5;y++)if(x<0?Math.abs(y)<=2:Math.abs(y)<=5-x)arrow.push([x,y]);
+const grid=b=>{const g=b.split('|'),o=[];g.forEach((r,y)=>[...r].forEach((c,x)=>c!=='.'&&o.push([x-(r.length-1)/2,(g.length-1)/2-y,c])));return o};
+const pics=['CCCCCCC..|CCCCCCCC.|CKKKCCCCC|CCCCCCCCC|CKKKKKKKC|CCCCCCCCC|CKKKKKKKC|CCCCCCCCC|CKKKKCCCC|CCCCCCCCC|CCCCCCCCC','OOOOOOOOOOO|OOOCOOOOOOO|OOOCCCOOOOO|OOOCCCCCOOO|OOOCCCCCCCO|OOOCCCCCOOO|OOOCCCOOOOO|OOOCOOOOOOO|OOOOOOOOOOO','SSSSSSSSSSS|SSSSSSSSSSS|SSSSSSSSSKS|SSSSSSSSKKS|SSSSSSSKKSS|SKSSSSKKSSS|SKKSSKKSSSS|SSKKKKSSSSS|SSSKKSSSSSS|SSSSSSSSSSS|SSSSSSSSSSS'].map(grid);
+/* one picture per project: search, routing, shopping bag, chip, groups */
+const icons=[['cobalt','...........|...XXXX....|..X....X...|.X......X..|.X......X..|.X......X..|..X....X...|...XXXX....|.......XX..|........XX.|...........'],
+ ['orange','...........|.......XX..|......XXXX.|.....X.XX..|....X......|.XXXXXXXXX.|....X......|.....X.XX..|......XXXX.|.......XX..|...........'],
+ ['ink','...........|....XXX....|...X...X...|...X...X...|.XXXXXXXXX.|.XXXXXXXXX.|.XXXXXXXXX.|.XXXXXXXXX.|.XXXXXXXXX.|.XXXXXXXXX.|...........'],
+ ['cobalt','...X.X.X...|...X.X.X...|..XXXXXXX..|XXX.....XXX|..X.XXX.X..|XXX.XXX.XXX|..X.XXX.X..|XXX.....XXX|..XXXXXXX..|...X.X.X...|...X.X.X...'],
+ ['orange','...........|.XXX.......|.XXX...XX..|.XXX...XX..|...........|...........|......XXXX.|.XX...XXXX.|.XX...XXXX.|......XXXX.|...........']]
+ .map(([c,g])=>{const p=grid(g.replace(/\./g,'_'));return make((a,o,i)=>{const q=p[i%121],l=Math.floor(i/121),d=Math.min(l,4),on=q[2]==='X',s=l>4?.8:.98;put(a,o,q[0],q[1],2-d*.98+(on&&!l?.75:0),s,s,s,0,0,0,on&&!l?col.white:col[c])})});
+/* piles for the customer page: how many of the 1,080 blocks each group gets */
+const share=[[805,272,3],[1073,0,7],[843,235,2]],base=[[-5.6,10,9],[5.4,6,6],[11.6,1,1]];
+/* the scenes, in page order */
+const wide=[.045,.955,.13,.56],right=[.52,.97,.14,.88],left=[.0,.47,.12,.88],phone=[.05,.95,.1,.49];
+const lightInk=[col.cream,col.orange,col.sky],named=nameSet(['ANSHUMAN'],lightInk),namedTall=nameSet(['ANSHU','MAN'],lightInk);
+const bye=[col.cream,col.ink,col.cobalt],thanks=nameSet(['THANK YOU'],bye),thanksTall=nameSet(['THANK','YOU'],bye);
+/* a ripple runs through the letters every few seconds */
+const flat=new Map([named,namedTall,thanks,thanksTall].map(n=>[n,n.a.slice()]));
+const ripple=(n,t)=>{const z=flat.get(n),c=((t%6)/2.4-.5)*n.w*1.3;for(let i=0;i<N;i++){const o=i*K,d=(n.a[o]-c)/3;n.a[o+2]=z[o+2]+(still?0:1.7*Math.exp(-d*d));n.a[o+1]=z[o+1]+(still?0:.5*Math.exp(-d*d))}};
+/* where three text columns sit, so each shape stands over its own column */
+let cols={};const over=(id,g,w,ry)=>{const c=cols[id];if(small()||!c)return(g-1)*14;const s=scenes.find(x=>x.id===id),k=pose(s)[2];return(c[g]/W-.5)*VW/k/Math.cos(ry)};
+const ring=[];for(let x=-12.5;x<13;x++)for(let y=-12.5;y<13;y++)if(Math.max(Math.abs(x),Math.abs(y))>11)ring.push([x,y]);
+/* the portrait as 32 x 32 blocks, which then fly out and become the frame */
+const face='777777777777778888888888888888888889889889888888888889889888888888888888888888888888888777777777777777778888888888888888888888999999999999999aaa99a999999999999999888888888888888888888888777777777777888888888888888888888999999999aaaaaa888666766aaaaaa99999999999999988988888888888888888877877777888888888888888899999999999999a666332111111110433766aaaaaa999999999999889888888888888888778777888888888888889999999999999aaa544100000011111111111222555aaaaaa99a999999999999888888888888888888888888888889999999999999aaa999111111432643864975754322111888aaaaaaaaa999999999999888888888888888888888888999999999999aaaaab766111643c86c86d97ea8fba976111777bbbaaaaaa99a999999999889888888888888888888889999999999aaaaaabbb444321b86c96c96d97da8eb9eca654555bbbaaaaaaaaa99999999999988888888888888888899999999999aaaaaaabbb555754b86865b87d98c97a87db9c98665bbbaaaaaaaaa99a999999999889888888888888889999999999aaaaaaaaabbb777975965432643b87a76643a87da9998bbbaabaaaaaaaaa99999999999988888888888899999999999aaaaaaaaaabbba98b76965743843c97da8965b98db9ba9bbbbbbaaaaaaaaa99999999999988888888888899999999999aaaaaaaaaabbba99c86d97c86c86da8ecbea9ecaecaca9bbbbbbaabaaaaaa99999999999988888888888899999999999aaaaaaaaabbbbbaac97d97c86964975b87b87da9ecbcaabbbbbbbbbaaaaaa99a99999999988888888888899999999999aaaaaaaaabbbbbbbb97c86532543955b87865b87ecabbabbbbbbaabaaaaaaaaa999999999888888888888889999999999aaaaaaaaababbbbb98b86753854955b87b98b98db9bbbbbbbbbaabaaaaaaaaa999999999888888888888889999999999aaaaaaaaaaabbbbbaa865432543754976876644ba9bbbbbbbbbaabaaaaaa99a999999999888888888888889999999999aaaaaaaaaaaabbbbbb965432221322332322976dbabbbbbbbbbaaaaaaaaa99999999999988888888888888999999999999aaaaaaabbbbbb777b87a75754643754a87ebacba888bbbbbbaaaaaaaaa999999999999888888888888888999999999aaaaaaaaa888445233bbbb87b75b76da8ea8ecbbbc334666888aaaaaaaaa999999999999888888888888888889999aaa999777444222223222999eeeb97c96d97ca9fff99933344422344466688899999a999889888888888888888999778555333222223222333222666eefeeeb98b99ffffff556333444333333333333444666888999888888888888888555223223333333333223223222555ede666223335aaafff445333333333333333333333333333888889888778888777222333333333333223223333222444ccc888223445aabcbc444333333333333333333334333333556889888777888555222333333333333233223333222333cccddd233667fffbbb333333333333333333333333333333444888888778888333222333333333333333222333333222bbbbab122345dddaaa333334333333333334333333333333444888888888777222222223333333333333223333333222999aaa112234bbc999223333333333333334333333333333333666888888555222222222223233333333323223333222777a9a123223aab888223333333333333333333333323333333555888778444222222222223223333223333223333222555999223223889666223333333333333333333333222333333444888777333222222222222233223223333223223223333777223123777555333333333333333333333333222222333333777777223222222112112223223223223323222333333445223123445434333333333333333333333223111222223223666666222222222112111222222222223323222223323223223223223333333223233333333333333222111222222222666555222222222111111222222222222223222222333223223223222333223222223223223333333111111222222222555'.match(/.{3}/g).map(h=>C('#'+h));let seen=0;const wait=.9;
+const golden=Math.PI*(3-Math.sqrt(5));
+const scenes=[
+ {id:'top',at:[.08,.92,.12,.47],rot:[.1,0],get:()=>small()?namedTall:named,live:(a,t)=>ripple(small()?namedTall:named,t)},
+ {id:'about',face:1,rot:[0,0],a:make((a,o,i)=>{const [x,y]=ring[i%ring.length],l=Math.floor(i/ring.length),s=l>4?.8:.98;put(a,o,x,y,-Math.min(l,4)*.98-.4,s,s,s,0,0,0,col.cream)}),
+  live:(a,t)=>{const since=still?99:seen?t-seen-wait:-1;for(let i=0;i<N;i++){const o=i*K,l=Math.floor(i/ring.length),q=ring[i%ring.length];
+    if(since<rn[i][3]*.9){const m=i%1024,c=face[m],s=i<1024?.7:.4;a[o]=(m%32-15.5)*.6875;a[o+1]=(15.5-Math.floor(m/32))*.6875;a[o+2]=i<1024?0:-.5;a[o+3]=a[o+4]=a[o+5]=s;a[o+9]=c[0];a[o+10]=c[1];a[o+11]=c[2]}
+    else{const s=l>4?.8:.98,g=((Math.atan2(q[1],q[0])+t*.8)%6.283+6.283)%6.283,c=g<.55?col.orange:g>3.14&&g<3.69?col.sky:col.cream;a[o]=q[0];a[o+1]=q[1];a[o+2]=-Math.min(l,4)*.98-.4;a[o+3]=a[o+4]=a[o+5]=s;a[o+9]=c[0];a[o+10]=c[1];a[o+11]=c[2]}}}},
+ {id:'how',at:[.06,.94,.13,.5],rot:[.2,-.12],w:41,h:12.5,a:make((a,o,i)=>{const g=Math.floor(i/360),m=i%360;
+   if(g===0)put(a,o,0,0,0,1,1,1,0,0,0,col.cream);
+   else if(g===1){const lx=m%8,ly=Math.floor(m/8)%9,lz=Math.floor(m/72);put(a,o,lx-3.5,ly-4,lz-2,.98,.98,.98,0,0,0,(lx+ly+lz)%5===0?col.cream:col.sky)}
+   else{const p=arrow[m%arrow.length];put(a,o,p[0],p[1],(Math.floor(m/arrow.length)-1)*.98,.98,.98,.98,0,0,0,col.orange)}}),
+  live:(a,t)=>{const x0=over('how',0,41,.12),x1=over('how',1,41,.12),x2=over('how',2,41,.12);for(let i=0;i<N;i++){const o=i*K;
+    if(i<360){const y=1-(i+.5)/180,r=Math.sqrt(1-y*y),u=i*golden+t*.35,nx=r*Math.cos(u),nz=r*Math.sin(u),hot=y>.1&&y<.62&&((i*golden)%6.283)<1.15,d=hot?5.65:5.05,c=hot?col.orange:col.cream;
+      a[o]=x0+nx*d;a[o+1]=y*d;a[o+2]=nz*d;a[o+3]=a[o+4]=.86;a[o+5]=.86;a[o+6]=Math.atan2(-y,nz);a[o+7]=Math.asin(nx);a[o+8]=0;a[o+9]=c[0];a[o+10]=c[1];a[o+11]=c[2]}
+    else if(i<720)a[o]=x1+(i%360)%8-3.5;
+    else a[o]=x2+arrow[(i-720)%arrow.length][0]+.5+(still?0:.6*Math.sin(t*1.6))}}},
+ {id:'projects',at:[.54,.95,.16,.86],rot:[.16,-.5],w:15,h:14,get:()=>{const s=scenes.find(x=>x.id==='projects');s.a=icons[icon];return s},a:icons[0],
+  live:(a,t)=>{if(!held&&!still){const n=Math.floor(t/2.8)%5;if(n!==icon)showIcon(n)}}},
+ {id:'find',at:right,rot:[.72,-.62],w:32,h:20,a:new Float32Array(N*K),
+  live:(a,t)=>{for(let i=0;i<N;i++){const n=Math.floor(i/9),l=i%9,up=n<named120;put(a,i*K,(n%20-9.5)*1.22,(up?l*(.62+.05*Math.sin(t*1.3+(n%20)*.45+Math.floor(n/20)*.6)):l*.03)-1.6,(Math.floor(n/20)-2.5)*2.5,.98,up?.6:.2,1.5,0,0,0,up?(l===8?col.orange:col.cobalt):col.mist)}}},
+ {id:'sort',at:left,rot:[.3,.42],w:30,h:19,a:new Float32Array(N*K),
+  live:(a,t)=>{for(let i=0;i<N;i++){const r=rn[i],lane=i%3,cell=Math.floor(i/3)%9;let u=(Math.floor(i/27)/40+t*.035)%1;const x=-16+u*32,mess=1-ease((x+15)/13),fan=ease((x-1)/6),fit=ease((x+3)/4),end=ease(u*14)*ease((1-u)*14),o=i*K;
+    put(a,o,x+(r[3]-.5)*2.4*(1-fit),(r[0]-.5)*(2.2+9*mess)*(1-fit)+((cell%3-1)*.82+(1-lane)*5.2*fan)*fit,(r[1]-.5)*(2+7*mess)*(1-fit)+(Math.floor(cell/3)-1)*.82*fit,.74*end,.74*end,.74*end,(r[2]*6+t*.5)*(1-fit),(r[3]*6+t*.4)*(1-fit),r[0]*6*(1-fit),x<.4?col.white:[col.cobalt,col.orange,col.ink][lane])}}},
+ {id:'pick',at:right,rot:[.5,-.6],w:25,h:21,a:new Float32Array(N*K),
+  live:a=>{const tall=rank.map(k=>[13,9,6][k]),tot=28*9;for(let i=0;i<N;i++){const o=i*K;if(i<tot){let k=Math.floor(i/9),c=0;while(k>=tall[c]){k-=tall[c];c++}const m=i%9;put(a,o,[0,-5,5][c]+(m%3-1)*.96,k*.96-5.2,(Math.floor(m/3)-1)*.96+[0,1.5,1.5][c],.95,.95,.95,0,0,0,[col.cobalt,col.orange,col.ink][c])}else{const n=i-tot;put(a,o,(n%36-17.5)*.72,-6.2,(Math.floor(n/36)-11)*.72,.6,.4,.6,0,0,0,col.mist)}}}},
+ {id:'shrink',at:left,rot:[.42,.6],w:18,h:18,a:make((a,o,i)=>put(a,o,0,0,0,1,1,1,0,0,0,(i%12+Math.floor(i/12)%10+Math.floor(i/120))%7===0?col.cream:col.orange)),
+  live:(a,t)=>{const k=edge;for(let i=0;i<N;i++){const o=i*K;a[o]=(i%12-5.5)*k;a[o+1]=(Math.floor(i/12)%10-4.5)*k;a[o+2]=(Math.floor(i/120)-4)*k;a[o+3]=a[o+4]=a[o+5]=k*.99}}},
+ {id:'group',at:[.52,.94,.15,.88],rot:[.34,-.42],w:33,h:20,a:new Float32Array(N*K),
+  live:a=>{const n=share[way];for(let i=0;i<N;i++){const g=i<n[0]?0:i<n[0]+n[1]?1:2,m=g===0?i:g===1?i-n[0]:i-n[0]-n[1],[x,w,d]=base[g],c=[col.cobalt,col.orange,col.ink][g];
+    put(a,i*K,x+m%w-(w-1)/2,Math.floor(m/w/d)-6,Math.floor(m/w)%d-(d-1)/2,.97,.97,.97,0,0,0,c)}}},
+ {id:'more',at:[.06,.94,.13,.5],rot:[.2,-.12],w:41,h:13,a:make((a,o,i)=>{const g=Math.floor(i/360),p=pics[g],m=i%360,q=p[m%p.length],z=Math.floor(m/p.length),front=z===0;put(a,o,q[0]+(g-1)*14,q[1],1-z*.98,.98,.98,.98,0,0,0,front&&q[2]==='K'?(g?col.white:col.cobalt):front&&q[2]==='C'?col.cream:[col.white,col.orange,col.cobalt][g])}),
+  live:a=>{for(let g=0;g<3;g++){const x=over('more',g,41,.12);for(let m=0;m<360;m++)a[(g*360+m)*K]=x+pics[g][m%pics[g].length][0]}}},
+ {id:'work',at:right,rot:[.5,-.55],w:32,h:23,a:make((a,o,i)=>{const s=Math.floor(i/270),m=i%270;put(a,o,(1.5-s)*6.4+(m%6-2.5),(1.5-s)*3.4+(Math.floor(m/54)-2),(Math.floor(m/6)%9-4),.98,.98,.98,0,0,0,col.grey)}),
+  live:(a,t)=>{for(let i=0;i<N;i++){const s=Math.floor(i/270),on=s===job,c=on?col.orange:col.grey,o=i*K;a[o+1]=(1.5-s)*3.4+(Math.floor(i%270/54)-2)+(on?1:0);a[o+9]=c[0];a[o+10]=c[1];a[o+11]=c[2]}}},
+ {id:'say',at:[.08,.92,.12,.47],rot:[.1,0],get:()=>small()?thanksTall:thanks,live:(a,t)=>ripple(small()?thanksTall:thanks,t)}];
+let job=0;
+
+/* helpers that belong to one scene */
+const gate=new T.Mesh(new T.TorusGeometry(3,.55,14,48),new T.MeshStandardMaterial({color:new T.Color('#2a1c17').convertSRGBToLinear(),roughness:.45}));gate.rotation.y=Math.PI/2;gate.castShadow=true;G.add(gate);
+const parcel=new T.Mesh(block,new T.MeshStandardMaterial({color:new T.Color('#ff5227').convertSRGBToLinear(),roughness:.4}));parcel.castShadow=true;G.add(parcel);
+const frame=new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(12.2,10.2,9.2)),new T.LineBasicMaterial({color:0x2a1c17,transparent:true}));G.add(frame);
+const tags=['Sales','Support','A person'].map(s=>{const e=document.createElement('div');e.className='tag';e.textContent=s;e.setAttribute('aria-hidden','true');document.body.append(e);return e});
+
+const ends=[0,1,2].map(()=>{const e=document.createElement('div');e.className='tag';e.setAttribute('aria-hidden','true');document.body.append(e);return e});let named3=-1;
+const floor=new T.Mesh(new T.BoxGeometry(27,.4,13),new T.MeshStandardMaterial({color:new T.Color('#d8d1cb').convertSRGBToLinear(),roughness:.8}));floor.position.set(1,-6.72,0);floor.receiveShadow=true;G.add(floor);
+
+/* layout */
+let W,H,VW,tops=[],jobs=[];
+const measure=()=>{W=cv.clientWidth;H=cv.clientHeight;VW=VH*W/H;R.setPixelRatio(Math.min(devicePixelRatio||1,small()?1.6:1.8));R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
+  tops=scenes.map(s=>$(s.id).getBoundingClientRect().top+scrollY);for(const id of['how','more'])cols[id]=[...document.querySelectorAll('#'+id+' .steps>div')].map(e=>{const r=e.getBoundingClientRect();return(r.left+r.right)/2});
+  jobs=[...document.querySelectorAll('.job')].slice(0,4).map(e=>e.getBoundingClientRect().top+scrollY)};
+const pose=s=>{if(s.face){const r=$('face').getBoundingClientRect();return[((r.left+r.right)/2/W-.5)*VW,(.5-(r.top+r.bottom)/2/H)*VH,(r.width-6)/22*VH/H,0,0]}const d=s.get?s.get():s,r=small()?phone:s.at,lift=small()?(scrollY-tops[scenes.indexOf(s)])/H*VH:0,k=Math.min((r[1]-r[0])*VW/d.w,(r[3]-r[2])*VH/d.h);return[((r[0]+r[1])/2-.5)*VW,(.5-(r[2]+r[3])/2)*VH+lift,k,s.rot[0],s.rot[1]]};
+const arr=s=>s.get?s.get().a:s.a;
+
+/* pointer pushes blocks away */
+const ptr=new T.Vector2(9,9),ray=new T.Raycaster(),inv=new T.Matrix4(),ro=new T.Vector3(),rd=new T.Vector3();let tilt=[0,0],heat=0;
+addEventListener('pointermove',e=>{ptr.set(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2);heat=1},{passive:true});
+addEventListener('touchmove',e=>{const p=e.touches[0];ptr.set(p.clientX/innerWidth*2-1,1-p.clientY/innerHeight*2);heat=1},{passive:true});
+addEventListener('touchend',()=>{ptr.set(9,9)},{passive:true});
+document.addEventListener('pointerleave',()=>ptr.set(9,9));
+
+const now=make((a,o,i)=>{const r=rn[i];put(a,o,(r[0]-.5)*70,(r[1]-.5)*44,(r[2]-.5)*24,1,1,1,r[1]*6,r[2]*6,r[3]*6,col.cream)});
+const dummy=new T.Object3D(),ic=mesh.instanceColor.array,v=new T.Vector3();
+let last=0,clock=0,intro=still?1:0,first=true;
+
+const draw=ms=>{
+  const dt=Math.min(.05,(ms-last)/1000||.016);last=ms;if(!still)clock+=dt;intro=Math.min(1,intro+dt/1.1);
+  /* which two scenes are we between? */
+  const mid=scrollY+H*.5,reach=H*(small()?.3:.36);let k=0,p=0;
+  for(let i=1;i<scenes.length;i++){const q=(mid-(tops[i]-reach))/(2*reach);if(q>=1)k=i;else if(q>0){k=i-1;p=q;break}else break}
+  if(k===scenes.length-1)p=0;
+  if(scrollY+H>=document.documentElement.scrollHeight-4){k=scenes.length-1;p=0}
+  const A=scenes[k],B=scenes[Math.min(k+1,scenes.length-1)];
+  job=0;jobs.forEach((y,i)=>{if(mid>y-20)job=i});
+  const near=A.face?1-p:B.face?p:0;if(near>.6&&!seen)seen=clock||.001;if(!near)seen=0;document.body.classList.toggle('veil',!still&&!(seen&&clock-seen>wait+.05));
+  A.live&&A.live(A.a,clock);if(p&&B.live)B.live(B.a,clock);
+  const a=arr(A),b=arr(B),pa=pose(A),pb=pose(B),e=ease(p),mix=i=>pa[i]+(pb[i]-pa[i])*e;
+  tilt[0]+=((Math.abs(ptr.x)<=1?ptr.x:0)*.12-tilt[0])*.06;tilt[1]+=((Math.abs(ptr.y)<=1?ptr.y:0)*.07-tilt[1])*.06;
+  G.position.set(mix(0),mix(1),0);G.scale.setScalar(mix(2));const sq=1-(A.face?1-e:B.face?e:0);G.rotation.set(mix(3)-tilt[1]*sq,mix(4)+(tilt[0]+(still?0:Math.sin(clock*.5)*.03))*sq,0);G.updateMatrixWorld();
+  ray.setFromCamera(ptr,cam);inv.copy(G.matrixWorld).invert();ro.copy(ray.ray.origin).applyMatrix4(inv);rd.copy(ray.ray.direction).transformDirection(inv);
+  heat*=.985;const reachIn=1.5/mix(2),push=still?0:Math.min(1,heat*1.4)*reachIn*1.5,flow=(A.id==='sort'&&!p);
+  for(let i=0;i<N;i++){
+    const o=i*K,r=rn[i],q=p?ease(p*1.7-r[3]*.7):0,arc=Math.sin(q*Math.PI),g=still||first&&still?1:1-Math.exp(-dt*(5+r[0]*9)*(.12+.88*intro));
+    let x=a[o]+(b[o]-a[o])*q+(r[0]-.5)*13*arc,y=a[o+1]+(b[o+1]-a[o+1])*q+(r[1]-.5)*11*arc,z=a[o+2]+(b[o+2]-a[o+2])*q+(r[2]*9)*arc;
+    if(push>.01){const dx=x-ro.x,dy=y-ro.y,dz=z-ro.z,s=dx*rd.x+dy*rd.y+dz*rd.z,ex=dx-s*rd.x,ey=dy-s*rd.y,ez=dz-s*rd.z,d=Math.sqrt(ex*ex+ey*ey+ez*ez);if(d<reachIn){const f=(1-d/reachIn)*push/(d+.2);x+=ex*f;y+=ey*f;z+=ez*f+(r[2]+.2)*push*(1-d/reachIn)}}
+    const jump=flow&&Math.abs(x-now[o])>18;
+    const h=jump?1:g;
+    now[o]+=(x-now[o])*h;now[o+1]+=(y-now[o+1])*h;now[o+2]+=(z-now[o+2])*h;
+    for(let j=3;j<12;j++){let t=a[o+j]+(b[o+j]-a[o+j])*q;if(j>5&&j<9)t+=arc*(r[j-6]-.5)*7;now[o+j]+=(t-now[o+j])*h}
+    dummy.position.set(now[o],now[o+1],now[o+2]);dummy.scale.set(now[o+3],now[o+4],now[o+5]);dummy.rotation.set(now[o+6],now[o+7],now[o+8]);dummy.updateMatrix();mesh.setMatrixAt(i,dummy.matrix);
+    ic[i*3]=now[o+9];ic[i*3+1]=now[o+10];ic[i*3+2]=now[o+11];
+  }
+  first=false;mesh.instanceMatrix.needsUpdate=mesh.instanceColor.needsUpdate=true;
+  const on=id=>A.id===id?1-e:B.id===id?e:0,s=on('sort'),f=on('shrink');
+  gate.visible=s>.02;gate.scale.setScalar(Math.max(.001,s));
+  sent.t+=dt/2.6;if(s>.9&&sent.t>2.4&&!still)sent.t=0;if(s<.3)sent.t=2;const u=Math.min(1,sent.t),px=-14+u*28,fan=ease((px-1)/6);
+  parcel.visible=s>.6&&sent.t<1.5;if(parcel.visible){parcel.position.set(px,(1-sent.lane)*5.2*fan,3*Math.sin(u*Math.PI)*.4);parcel.scale.setScalar(2.5*ease(u*8)*(1-ease((sent.t-1.1)/.4))+.001);parcel.rotation.set(0,(1-ease((px+3)/5))*clock*3,0)}
+  frame.visible=f>.05;frame.material.opacity=f*f;
+  tags.forEach((t,i)=>{t.style.opacity=s>.75?(s-.75)*4:0;if(s>.7){v.set(small()?12:13.5,(1-i)*5.2+2.4,0).applyMatrix4(G.matrixWorld).project(cam);t.style.transform=`translate(${(v.x*.5+.5)*W}px,${(.5-v.y*.5)*H}px) translate(-50%,-50%)`}});
+  const c=on('group');floor.visible=c>.02;floor.scale.setScalar(Math.max(.001,c));
+  const nk=way+(small()?10:0);if(named3!==nk){named3=nk;ends.forEach((e,g)=>{const w=ways[way][2].find(x=>x[0]===g);e.textContent=w?(small()?w[2]:w[1]+' '+w[2]):''})}
+  ends.forEach((t,g)=>{const n=share[way][g];t.style.opacity=n&&c>.75?(c-.75)*4:0;if(c>.7){const[x,w,d]=base[g];v.set(g===2?x-.6:x,Math.ceil(n/w/d)-5.2+(g===2?1.2:0),0).applyMatrix4(G.matrixWorld).project(cam);t.style.transform=`translate(${(v.x*.5+.5)*W}px,${(.5-v.y*.5)*H}px) translate(-50%,-100%)`}});
+  R.render(scene,cam);
+};
+let busy=false;
+const loop=ms=>{if(document.hidden){busy=false;return}if(quick.open)last=ms;else draw(ms);requestAnimationFrame(loop)};
+const wake=()=>{if(!busy&&!document.hidden){busy=true;last=performance.now();requestAnimationFrame(loop)}};
+measure();const box=new ResizeObserver(measure);box.observe(document.body);addEventListener('resize',measure);
+if(still){const one=()=>requestAnimationFrame(draw);one();new ResizeObserver(one).observe(document.body);addEventListener('scroll',one,{passive:true});addEventListener('resize',one);document.querySelectorAll('.try').forEach(e=>e.addEventListener('click',one))}
+else{wake();document.addEventListener('visibilitychange',wake)}
+cv.addEventListener('webglcontextlost',()=>document.body.classList.add('flat'));
+};
+try{start()}catch(err){document.body.classList.add('flat')}
+}
+</script>
+</body>
+</html>
