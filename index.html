@@ -50,7 +50,7 @@ section{background:var(--paper);padding:104px max(5vw,20px) 72px;min-height:118v
 .dark{background:var(--ink);color:#fff}
 .dark .btn{background:var(--orange);color:var(--ink)}.dark .btn.ghost{background:transparent;color:#fff}
 #top,#how,#more,#say{grid-template-columns:minmax(0,1fr);align-items:end;padding-bottom:clamp(28px,5vh,52px)}
-#top,#say{min-height:100vh;min-height:100svh}#how,#more{min-height:106svh}
+#top,#say{min-height:100vh;min-height:100svh}#how{min-height:0;align-items:start;padding-top:48vh;padding-top:48svh}#more{min-height:106svh}
 #top .txt,#say .txt{max-width:1080px;width:100%;margin-inline:auto;justify-items:center;text-align:center;gap:18px}
 #top .lead,#say .lead{max-width:680px}#top .lead{color:#d9d2de}
 .row{justify-content:inherit}#top .row,#say .row{justify-content:center}
@@ -58,9 +58,10 @@ section{background:var(--paper);padding:104px max(5vw,20px) 72px;min-height:118v
 .strip dt{color:#b5abbd}.strip dd{margin:2px 0 0;font-weight:700}
 .nm{display:none}
 
-#about .txt{grid-column:1/-1;max-width:1080px;width:100%;margin-inline:auto;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(56px,9vw,130px);align-items:center}
+#about .txt{grid-column:1/-1;max-width:1160px;width:100%;margin-inline:auto;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(48px,6vw,90px);align-items:center}
 #about{min-height:100vh;min-height:100svh}#face{width:100%;height:auto;display:block;border-radius:6px;transition:opacity .8s}.veil:not(.flat) #face{opacity:0;transition-duration:.2s}
 .me{display:grid;gap:16px}.me .lead{color:#fff;font-size:22px}.me p{color:#d9d2de}
+.focus{margin:6px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:1px solid #4a4055;padding-top:18px}.focus dt{font-weight:700;color:#fff}.focus dd{margin:4px 0 0;font-size:16px;line-height:1.45;color:#d9d2de}
 
 dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;background:var(--paper);color:var(--ink);padding:clamp(16px,3vh,40px) max(5vw,20px);overflow:auto}
 dialog[open]{display:grid;gap:clamp(14px,2.6vh,30px);align-content:safe center}
@@ -75,7 +76,10 @@ dialog[open]{display:grid;gap:clamp(14px,2.6vh,30px);align-content:safe center}
 .steps>div{display:grid;gap:8px;justify-items:center;align-content:start}
 .steps h3{font-size:28px;font-weight:900}.steps p{max-width:38ch}
 #how h2,#more h2{justify-self:center;text-align:center}
-.eg{border-top:1px solid #4a4055;padding-top:20px;max-width:920px;justify-self:center;text-align:center;color:#d9d2de}.eg strong{color:#fff}
+#how .steps{text-align:left}#how .steps>div{justify-items:start;gap:12px;grid-template-rows:subgrid;grid-row:span 4}#how .steps{row-gap:0}
+#how .steps ul{margin:0;padding-left:20px;display:grid;gap:5px;align-content:start;color:#d9d2de}#how .steps li::marker{color:var(--orange)}
+.eg{border-top:1px solid #4a4055;padding-top:12px;font-size:16px;color:#d9d2de}.eg strong{color:#fff}
+.src{justify-self:center;text-align:center;font-size:16px;color:#b5abbd}
 #more .steps a{display:inline-flex;min-height:44px;align-items:center;font-weight:700}
 
 #menu{list-style:none;margin:6px 0 0;padding:0;width:100%}
@@ -121,7 +125,7 @@ summary::-webkit-details-marker{display:none}
 .open{display:inline-flex;align-items:center;gap:10px;font-weight:700;min-height:44px}
 .job.main h3{font-size:clamp(28px,3vw,38px);font-weight:900;line-height:1.08}
 .full{display:grid;gap:20px;padding-top:12px}.full h4{margin:0 0 4px;font:700 18px/1.3 "Red Hat Text",sans-serif}
-.full p,.full ul{margin:0;color:#e6e0ea}.full ul{padding-left:20px;display:grid;gap:5px}
+.full li::marker{color:var(--orange)}.full p,.full ul{margin:0;color:#e6e0ea}.full ul{padding-left:20px;display:grid;gap:5px}
 .full .rel{background:#2a2233;border-radius:14px;padding:14px 18px;font-size:16px}
 .job.plain{padding-bottom:34px;display:grid;gap:6px}
 .kit{display:grid;gap:12px;width:100%;border-top:1px solid #4a4055;padding-top:28px}
@@ -139,7 +143,7 @@ summary::-webkit-details-marker{display:none}
  .cols{grid-template-columns:minmax(0,1fr)}dialog[open]{align-content:start}#quick header{padding:56px 0 0;gap:16px;align-items:start}#quick header img{width:84px;height:84px}
  #bar .qk{display:none}
  #work{padding-block:0 60px}.line{padding-left:28px}.job::before{left:-28px}
- .steps{grid-template-columns:minmax(0,1fr)}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:minmax(0,1fr)}#how{padding-top:0}#how .steps{row-gap:36px}#how .steps>div{grid-template-rows:none;grid-row:auto}.focus{grid-template-columns:minmax(0,1fr);gap:14px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}
  #bar{font-size:14px;gap:0;padding:4px 12px}#bar a{padding:0 9px}#bar a:first-child{margin-left:-6px;font-size:17px}
  @media(max-width:400px){#bar{padding-inline:8px;font-size:13px}#bar a{padding:0 6px}#bar a:first-child{font-size:15px;margin-left:0}}
  #out dl{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -163,18 +167,19 @@ summary::-webkit-details-marker{display:none}
 <section id="about" class="dark"><div class="txt">
   <img id="face" src="photo.jpg" width="760" height="760" alt="Anshuman Nayak in a charcoal suit and navy tie">
   <div class="me"><h2>About me</h2>
-  <p class="lead">I work where business and engineering meet. I can speak with a customer, find the pattern in the data, and build the fix myself.</p>
-  <p>At CityFurnish, I work in the Founder's Office on growth, AI and operations. Before that, I built and tested software at Tata Consultancy Services.</p>
-  <p>Outside work, you'll find me at the gym or watching a documentary.</p></div>
+  <p class="lead">I'm a Computer Science graduate who works where business and engineering meet. I diagnose operational problems, then design and build the systems that solve them.</p>
+  <p>In the Founder's Office at CityFurnish, a Y Combinator-backed furniture rental company, I own projects from first analysis to launch. My work spans growth campaigns, automated customer journeys, partner sourcing, AI voice agent quality and reporting for the founder.</p>
+  <p>My technical foundation comes from Tata Consultancy Services, where I developed a document-based AI assistant and automated application testing, and from Solar Secure Solutions, where I built e-commerce features. I also design and launch my own AI products.</p>
+  <dl class="focus"><div><dt>Growth and operations</dt><dd>Lifecycle campaigns, customer research, process improvement and founder reporting</dd></div><div><dt>AI and automation</dt><dd>Workflow automation, AI assistants, prompt design and quality evaluation</dd></div><div><dt>Engineering</dt><dd>Python and TypeScript applications, REST APIs and automated testing</dd></div></dl></div>
 </div></section>
 
 <section id="how" class="dark"><div class="txt">
   <h2>How I deliver</h2>
   <div class="steps">
-    <div><h3>Diagnose</h3><p>I combine customer conversations, hands-on product testing and data analysis to isolate the root cause.</p></div>
-    <div><h3>Build</h3><p>I design the leanest solution that works, from workflow automation to full-stack AI applications.</p></div>
-    <div><h3>Scale</h3><p>I launch, measure adoption, and refine through structured experiments.</p></div></div>
-  <p class="eg"><strong>In practice:</strong> at CityFurnish, I led a segmented AutoPay adoption campaign, with tailored messaging for five customer segments and conversion tracking from launch.</p>
+    <div><h3>Diagnose</h3><p>I establish the root cause before proposing a solution, using evidence from customers, the product and the data.</p><ul><li>Customer interviews and support conversation reviews</li><li>End-to-end product testing as a real user</li><li>Funnel, segment and cost analysis</li></ul><p class="eg"><strong>In practice:</strong> grouped customers by what was stopping them from switching to automatic payments.</p></div>
+    <div><h3>Build</h3><p>I design the leanest solution that will hold up in daily use, and build it myself wherever possible.</p><ul><li>Automated WhatsApp, email and push journeys</li><li>Internal tools and workflow automations</li><li>AI assistants and full-stack applications</li></ul><p class="eg"><strong>In practice:</strong> created a separate campaign, with its own message, for each of the five groups.</p></div>
+    <div><h3>Scale</h3><p>I launch, measure what changes, and turn the results into clear next steps for the team.</p><ul><li>Conversion and adoption tracking from launch</li><li>A/B tests on messaging</li><li>Recommendations that decision-makers can act on</li></ul><p class="eg"><strong>In practice:</strong> tracked adoption after launch and presented a five-point action plan to the founder.</p></div></div>
+  <p class="src">All three examples come from one project: the AutoPay adoption campaign I led at CityFurnish.</p>
 </div></section>
 
 <section id="projects"><div class="txt">
@@ -217,14 +222,15 @@ summary::-webkit-details-marker{display:none}
 <section id="pick"><div class="txt">
   <p class="which">Project 3 of 5: AI product</p>
   <h2>BUYWISE shopping assistant</h2>
-  <p class="lead">Describe what you need in plain words, and get a ranked shortlist with clear reasons and trade-offs.</p>
+  <p class="lead">Describe what you need in English, Hindi or Hinglish, and get a ranked shortlist with clear reasons and trade-offs.</p>
   <dl class="facts"><div><dt>Challenge</dt><dd>Generic "best product" lists ignore your budget and priorities.</dd></div><div><dt>Approach</dt><dd>Built a full-stack AI assistant that turns a request into a budget, a purpose and a ranking.</dd></div></dl>
   <div class="try" role="group" aria-label="What matters most" id="pri"></div>
   <ol class="card" id="list" aria-live="polite"></ol>
-  <p class="small">Choose what matters most and watch the ranking change. This is a simplified demo with sample laptops.</p>
-  <details class="how"><summary>How it works</summary><ol><li>You describe what you need in your own words.</li><li>The assistant converts it into a budget, a purpose and priorities.</li><li>It gathers products, removes duplicates and ranks what fits. Missing details stay visible.</li><li>You can compare the finalists and ask follow-up questions.</li></ol><p>The website and server share one set of data rules, and more than 250 automated tests cover both. It's a working prototype that runs on sample products.</p></details>
+  <p class="small">Choose what matters most and watch the ranking change, or open the full app and type your own request, even in Hinglish.</p>
+  <details class="how"><summary>How it works</summary><ol><li>You describe what you need in your own words.</li><li>Gemini turns it into a product, a budget and must-haves.</li><li>Tested code, not the AI, ranks what fits. If something can't be checked, it says so.</li><li>You can compare the finalists and ask follow-up questions.</li></ol><p>The website and server share one set of data rules, and more than 400 automated tests cover both. The live demo runs on sample products.</p></details>
   <p class="made">Built with TypeScript, React, Node.js, LangGraph and Gemini.</p>
-  <a class="btn" href="https://github.com/Anshuman7183/BUYWISE">View on GitHub</a>
+  <div class="row"><a class="btn" href="https://buywise-web-staging.onrender.com">Try it live</a><a class="btn ghost" href="https://github.com/Anshuman7183/BUYWISE">View on GitHub</a></div>
+  <p class="small">The first search can take about a minute while the free server wakes up.</p>
 </div></section>
 
 <section id="shrink" class="right"><div class="txt">
@@ -265,10 +271,10 @@ summary::-webkit-details-marker{display:none}
   <h2>Experience</h2>
   <p class="lead">Business and engineering roles, most recent first.</p>
   <div class="line">
-    <details class="job main" open><summary><small>Aug to Dec 2026, Gurugram</small><h3>Founder's Office Intern, CityFurnish</h3><p class="lead">Owned projects across growth, customer automation, AI quality and founder support at a Y Combinator-backed furniture rental company.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>Growth campaigns</h4><p>Led referral, repeat-order and AutoPay campaigns across WhatsApp, push and email. Segmented customers by barrier to adoption, tailored messaging for each segment and tracked conversion after launch.</p></div><div><h4>Customer lifecycle automation</h4><p>Managed and optimised automated CRM journeys covering onboarding, payments, referrals, extensions, cancellations and collections, including a redesign of early overdue-payment communication.</p></div><div><h4>Partner sourcing tool</h4><p>Built a lead-sourcing system with Google Sheets, Apps Script and AI coding tools, replacing manual research with an outreach-ready partner database.</p></div><div><h4>Customer experience and AI quality</h4><p>Conducted customer interviews and end-to-end product testing to identify friction. Audited AI chatbot and voice agent conversations, and refined scripts to improve accuracy and handovers.</p></div><div><h4>Founder's Office</h4><p>Delivered data reports, vendor evaluations and cross-functional problem analysis to support founder decisions.</p></div><p><strong>Tools:</strong> SagePilot, GA4, Metabase, Google Sheets, Apps Script, Claude</p></div></details>
-    <details class="job"><summary><small>Sep to Nov 2026, alongside CityFurnish</small><h3>Sales Development Representative, DNote Arka</h3><p class="lead">Outbound sales development for an AI workspace built for startups.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>Account research</h4><p>Identified and prioritised target accounts, and mapped decision-makers to likely use cases.</p></div><div><h4>Outreach</h4><p>Supported outbound prospecting, captured customer requirements and managed follow-ups.</p></div></div></details>
-    <details class="job"><summary><small>Apr to Jun 2026</small><h3>Software Engineer Intern, Tata Consultancy Services</h3><p class="lead">AI application development and test automation for web apps and APIs.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>AI development</h4><p>Developed a retrieval-augmented (RAG) career assistant with LangChain, ChromaDB, Ollama and FastAPI that grounds its answers in source documents.</p></div><div><h4>Test automation</h4><ul><li>Automated end-to-end browser tests with TypeScript, Playwright and Cucumber.</li><li>Validated REST APIs and performed regression testing.</li><li>Reproduced defects and tracked them to resolution in Jira.</li></ul></div></div></details>
-    <details class="job"><summary><small>Sep to Dec 2024</small><h3>Software Engineer Intern, Solar Secure Solutions</h3><p class="lead">Full-stack development for an e-commerce platform.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>E-commerce features</h4><p>Developed authentication, product catalogue, cart, ordering and order-tracking features.</p></div><div><h4>Engineering</h4><p>Built server-side functionality and REST APIs with Python, Flask and SQL, with a JavaScript front end.</p></div></div></details>
+    <details class="job main" open><summary><small>Aug to Dec 2026, Gurugram</small><h3>Founder's Office Intern, CityFurnish</h3><p class="lead">Owned projects across growth, customer lifecycle automation, partnerships, AI quality and founder support at a Y Combinator-backed furniture and appliance rental company.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>Growth campaigns</h4><ul><li>Led referral, repeat-order and AutoPay campaigns across WhatsApp, push and email, from audience selection to post-launch analysis.</li><li>Segmented AutoPay customers into five groups by barrier to adoption, and tailored the message to each.</li><li>Ran A/B tests on messaging and tracked clicks, adoption and conversion.</li></ul></div><div><h4>Customer lifecycle automation</h4><ul><li>Managed automated CRM journeys covering onboarding, payments, referrals, extensions, cancellations and collections.</li><li>Redesigned early overdue-payment communication and the milestones in the loyalty programme.</li><li>Analysed messaging spend by journey to support cost control.</li></ul></div><div><h4>Partner sourcing tool</h4><ul><li>Built a lead-sourcing system with Google Sheets, Apps Script and AI coding tools, replacing manual research.</li><li>Organised the results into an outreach-ready partner database covering multiple cities.</li></ul></div><div><h4>Customer experience and AI quality</h4><ul><li>Spoke with customers and tested the order journey end to end, turning friction points into clear requirements for product and engineering.</li><li>Audited AI chatbot and voice agent conversations for incorrect answers and missed handovers.</li><li>Rewrote voice agent scripts to improve clarity, accuracy and escalation.</li></ul></div><div><h4>Founder's Office</h4><ul><li>Prepared performance reports on referrals, payments and order recovery, with recommendations for the founder.</li><li>Researched and compared technology vendors, and recommended a pilot.</li><li>Worked with operations, data and engineering teams to move fixes forward.</li></ul></div><p><strong>Tools:</strong> SagePilot, GA4, Metabase, Google Sheets, Apps Script, Claude</p></div></details>
+    <details class="job"><summary><small>Sep to Nov 2026, alongside CityFurnish</small><h3>Sales Development Representative, DNote Arka</h3><p class="lead">Outbound sales development for a B2B AI workspace built for startups.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>Account research</h4><ul><li>Identified and prioritised target startups that fit the product.</li><li>Mapped decision-makers to the use cases most relevant to them.</li></ul></div><div><h4>Outreach</h4><ul><li>Wrote outbound messages tailored to each account.</li><li>Captured customer requirements and managed follow-ups.</li></ul></div></div></details>
+    <details class="job"><summary><small>Apr to Jun 2026</small><h3>Software Engineer Intern, Tata Consultancy Services</h3><p class="lead">AI application development and test automation for web applications and APIs, working in an Agile team.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>AI development</h4><ul><li>Developed a retrieval-augmented (RAG) career assistant with LangChain, ChromaDB, Ollama and FastAPI.</li><li>Grounded its answers in source documents, so responses come from the knowledge base rather than guesswork.</li></ul></div><div><h4>Test automation</h4><ul><li>Automated end-to-end browser tests with TypeScript, Playwright and Cucumber.</li><li>Validated REST APIs and performed regression testing.</li><li>Reproduced defects and tracked them to resolution in Jira.</li></ul></div></div></details>
+    <details class="job"><summary><small>Sep to Dec 2024</small><h3>Software Engineer Intern, Solar Secure Solutions</h3><p class="lead">Full-stack development for an e-commerce platform, from customer login to order tracking.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>E-commerce features</h4><ul><li>Developed authentication, product catalogue and cart features.</li><li>Built the ordering and order-tracking flow.</li></ul></div><div><h4>Engineering</h4><ul><li>Built server-side functionality and REST APIs with Python, Flask and SQL.</li><li>Connected them to a JavaScript front end.</li></ul></div></div></details>
     <div class="job plain"><small>2022 to 2026</small><h3>B.Tech in Computer Science, VIT Bhopal University</h3><p>Tech Lead, Software Development Club.</p></div>
   </div>
   <div class="kit"><h3>Core skills</h3>
@@ -298,7 +304,7 @@ summary::-webkit-details-marker{display:none}
     <div><h3>Top projects</h3><ul>
       <li><a href="https://github.com/Anshuman7183/Typewise-Findability-Engine">Typewise Findability Engine</a><span>Analysed 120 AI and search answers to find 16 growth opportunities.</span></li>
       <li><a href="https://github.com/Anshuman7183/AI-Workflowops-Triage-System">AI Request Triage</a><span>Routes business requests with AI, fixed rules and a human fallback.</span></li>
-      <li><a href="https://github.com/Anshuman7183/BUYWISE">BUYWISE</a><span>Full-stack AI shopping assistant with 250+ automated tests.</span></li></ul></div>
+      <li><a href="https://buywise-web-staging.onrender.com">BUYWISE (live demo)</a><span>AI shopping assistant that understands English, Hindi and Hinglish, with 400+ automated tests.</span></li></ul></div>
     <div><h3>Skills</h3><ul>
       <li><strong>Growth and analytics</strong><span>CRM campaigns, segmentation, SQL, GA4, Metabase</span></li>
       <li><strong>AI and automation</strong><span>LangChain, LangGraph, RAG, Gemini, n8n</span></li>
@@ -436,7 +442,7 @@ const scenes=[
   live:(a,t)=>{const since=still?99:seen?t-seen-wait:-1;for(let i=0;i<N;i++){const o=i*K,l=Math.floor(i/ring.length),q=ring[i%ring.length];
     if(since<rn[i][3]*.9){const m=i%1024,c=face[m],s=i<1024?.7:.4;a[o]=(m%32-15.5)*.6875;a[o+1]=(15.5-Math.floor(m/32))*.6875;a[o+2]=i<1024?0:-.5;a[o+3]=a[o+4]=a[o+5]=s;a[o+9]=c[0];a[o+10]=c[1];a[o+11]=c[2]}
     else{const s=l>4?.8:.98,g=((Math.atan2(q[1],q[0])+t*.8)%6.283+6.283)%6.283,c=g<.55?col.orange:g>3.14&&g<3.69?col.sky:col.cream;a[o]=q[0];a[o+1]=q[1];a[o+2]=-Math.min(l,4)*.98-.4;a[o+3]=a[o+4]=a[o+5]=s;a[o+9]=c[0];a[o+10]=c[1];a[o+11]=c[2]}}}},
- {id:'how',at:[.06,.94,.13,.5],rot:[.2,-.12],w:41,h:12.5,a:make((a,o,i)=>{const g=Math.floor(i/360),m=i%360;
+ {id:'how',at:[.06,.94,.12,.42],rot:[.2,-.12],w:41,h:12.5,a:make((a,o,i)=>{const g=Math.floor(i/360),m=i%360;
    if(g===0)put(a,o,0,0,0,1,1,1,0,0,0,col.cream);
    else if(g===1){const lx=m%8,ly=Math.floor(m/8)%9,lz=Math.floor(m/72);put(a,o,lx-3.5,ly-4,lz-2,.98,.98,.98,0,0,0,(lx+ly+lz)%5===0?col.cream:col.sky)}
    else{const p=arrow[m%arrow.length];put(a,o,p[0],p[1],(Math.floor(m/arrow.length)-1)*.98,.98,.98,.98,0,0,0,col.orange)}}),
@@ -480,7 +486,7 @@ let W,H,VW,tops=[],jobs=[];
 const measure=()=>{W=cv.clientWidth;H=cv.clientHeight;VW=VH*W/H;R.setPixelRatio(Math.min(devicePixelRatio||1,small()?1.6:1.8));R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
   tops=scenes.map(s=>$(s.id).getBoundingClientRect().top+scrollY);for(const id of['how','more'])cols[id]=[...document.querySelectorAll('#'+id+' .steps>div')].map(e=>{const r=e.getBoundingClientRect();return(r.left+r.right)/2});
   jobs=[...document.querySelectorAll('.job')].slice(0,4).map(e=>e.getBoundingClientRect().top+scrollY)};
-const pose=s=>{if(s.face){const r=$('face').getBoundingClientRect();return[((r.left+r.right)/2/W-.5)*VW,(.5-(r.top+r.bottom)/2/H)*VH,(r.width-6)/22*VH/H,0,0]}const d=s.get?s.get():s,r=small()?phone:s.at,lift=small()?(scrollY-tops[scenes.indexOf(s)])/H*VH:0,k=Math.min((r[1]-r[0])*VW/d.w,(r[3]-r[2])*VH/d.h);return[((r[0]+r[1])/2-.5)*VW,(.5-(r[2]+r[3])/2)*VH+lift,k,s.rot[0],s.rot[1]]};
+const pose=s=>{if(s.face){const r=$('face').getBoundingClientRect();return[((r.left+r.right)/2/W-.5)*VW,(.5-(r.top+r.bottom)/2/H)*VH,(r.width-6)/22*VH/H,0,0]}const d=s.get?s.get():s,r=small()?phone:s.at,lift=small()||s.id==='how'?(scrollY-tops[scenes.indexOf(s)])/H*VH:0,k=Math.min((r[1]-r[0])*VW/d.w,(r[3]-r[2])*VH/d.h);return[((r[0]+r[1])/2-.5)*VW,(.5-(r[2]+r[3])/2)*VH+lift,k,s.rot[0],s.rot[1]]};
 const arr=s=>s.get?s.get().a:s.a;
 
 /* pointer pushes blocks away */
