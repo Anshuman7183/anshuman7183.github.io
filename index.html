@@ -186,7 +186,7 @@ summary::-webkit-details-marker{display:none}
   <h2>Selected projects</h2>
   <p class="lead">Five projects I designed and built. Choose one to go straight to it, or keep scrolling.</p>
   <ol id="menu">
-    <li><a href="#find"><strong>Typewise Findability Engine</strong><span>Measures which companies AI assistants recommend</span></a></li>
+    <li><a href="#find"><strong>Sifarish</strong><span>Checks whether AI shopping advice is right</span></a></li>
     <li><a href="#sort"><strong>AI Request Triage</strong><span>Routes every business request to the right owner</span></a></li>
     <li><a href="#pick"><strong>BUYWISE</strong><span>Turns a shopping need into a ranked shortlist</span></a></li>
     <li><a href="#shrink"><strong>EdgeVision Benchmark</strong><span>Makes an AI model smaller and faster</span></a></li>
@@ -194,16 +194,17 @@ summary::-webkit-details-marker{display:none}
 </div></section>
 
 <section id="find"><div class="txt">
-  <p class="which">Project 1 of 5: AI market research</p>
-  <h2>Typewise Findability Engine</h2>
-  <p class="lead">When a buyer asks ChatGPT or Google which software to choose, which companies get named? This research tool measures it.</p>
-  <dl class="facts"><div><dt>Challenge</dt><dd>Buyers now rely on AI for recommendations, and most companies can't see whether they appear.</dd></div><div><dt>Approach</dt><dd>Ran 20 buyer questions across 6 search and AI platforms, then analysed all 120 answers.</dd></div><div><dt>Outcome</dt><dd>Identified 16 prioritised growth opportunities for Typewise, a customer service AI company.</dd></div></dl>
-  <div class="try" role="group" aria-label="Choose a company" id="cos"></div>
-  <div aria-live="polite"><div class="big" id="coN">81 of 120</div><p id="coT">answers named Zendesk.</p></div>
-  <p class="small"><span class="d3">Each stack is one answer. The tall ones named the company you chose. </span>An independent study from July 2026.</p>
-  <details class="how"><summary>How it works</summary><ol><li>I wrote 20 questions a buyer would really ask.</li><li>Each one went, word for word, to Google, ChatGPT, Gemini, Perplexity, Claude and Copilot, giving 120 answers.</li><li>Python scripts standardise the company names and count who appears, where, and with which sources.</li><li>The gaps are scored and matched to content Typewise has already published, which produces a ranked action plan.</li></ol><p>Every number can be rebuilt from the saved answers, and 308 automated tests check the data and calculations. It's one snapshot, not a market-share estimate.</p></details>
-  <p class="made">Built with Python, pandas and Streamlit.</p>
-  <a class="btn" href="https://github.com/Anshuman7183/Typewise-Findability-Engine">View on GitHub</a>
+  <p class="which">Project 1 of 5: AI product and research</p>
+  <h2>Sifarish</h2>
+  <p class="lead">People now ask AI what to buy. Sifarish checks whether the product is real and the price is right.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>AI answers sound sure, even when a product can't be found or its price is out of date.</dd></div><div><dt>Approach</dt><dd>Asked 2 AI models 20 shopping questions in English and Hinglish, then checked 104 recommendations against real shop pages.</dd></div><div><dt>Outcome</dt><dd>Only 15 held up. With web search on, every product was real, but most prices were still off.</dd></div></dl>
+  <div class="try" role="group" aria-label="Choose a result" id="cos"></div>
+  <div aria-live="polite"><div class="big" id="coN">15 of 104</div><p id="coT">were usable: on sale in India at about the price the AI gave.</p></div>
+  <p class="small"><span class="d3">Each stack is one checked recommendation. The tall ones had the result you chose. </span>A small sample from December 2026.</p>
+  <details class="how"><summary>How it works</summary><ol><li>20 everyday shopping questions go to the AI models, in English and Hinglish, with and without web search.</li><li>Code reads each product and price, and picks at random which ones to check.</li><li>An AI assistant finds the shop page, and I confirm or correct every result.</li><li>On the live site, anyone can paste an AI's answer or ask a question, and see the facts for each product.</li></ol><p>Every raw answer is public, and more than 400 automated tests cover the project. It grew out of my earlier study of how 6 AI and search platforms recommend software companies. <a href="https://typewise-findability-engine-x5ktxxemynmcpa5ds4tg6l.streamlit.app/">See that study's dashboard</a>.</p></details>
+  <p class="made">Built with Python, FastAPI, JavaScript, Gemini and Groq.</p>
+  <div class="row"><a class="btn" href="https://anshuman7183.github.io/sifarish/">Try it live</a><a class="btn ghost" href="https://github.com/Anshuman7183/sifarish">View on GitHub</a></div>
+  <p class="small">The live checker can take about a minute to wake up.</p>
 </div></section>
 
 <section id="sort" class="right"><div class="txt">
@@ -302,7 +303,7 @@ summary::-webkit-details-marker{display:none}
       <li><strong>Software Engineer Intern, TCS</strong><span>Apr to Jun 2026. RAG assistant and test automation.</span></li>
       <li><strong>Software Engineer Intern, Solar Secure</strong><span>Sep to Dec 2024. Full-stack e-commerce development.</span></li></ul></div>
     <div><h3>Top projects</h3><ul>
-      <li><a href="https://github.com/Anshuman7183/Typewise-Findability-Engine">Typewise Findability Engine</a><span>Analysed 120 AI and search answers to find 16 growth opportunities.</span></li>
+      <li><a href="https://anshuman7183.github.io/sifarish/">Sifarish (live)</a><span>Checks AI shopping advice. Only 15 of 104 recommendations held up against real shop pages.</span></li>
       <li><a href="https://github.com/Anshuman7183/AI-Workflowops-Triage-System">AI Request Triage</a><span>Routes business requests with AI, fixed rules and a human fallback.</span></li>
       <li><a href="https://buywise-web-staging.onrender.com">BUYWISE (live demo)</a><span>AI shopping assistant that understands English, Hindi and Hinglish, with 400+ automated tests.</span></li></ul></div>
     <div><h3>Skills</h3><ul>
@@ -338,9 +339,9 @@ ask(0);
 /* a row of choices that redraws its section */
 const choose=(id,names,show)=>{const set=i=>{names.forEach((_,k)=>$(id+k).setAttribute('aria-pressed',k===i));show(i)};
   $(id).innerHTML=names.map((n,i)=>`<button id="${id}${i}" type="button">${n}</button>`).join('');names.forEach((_,i)=>$(id+i).addEventListener('click',()=>set(i)));set(0)};
-/* mentions in 120 answers, counted from the study's data */
-const cos=[['Zendesk',81],['Intercom',80],['Salesforce',49],['Typewise',12]];let named120=81;
-choose('cos',cos.map(c=>c[0]),i=>{named120=cos[i][1];$('coN').textContent=named120+' of 120';$('coT').textContent=`answers named ${cos[i][0]}.`});
+/* what 104 checked recommendations turned out to be, counted from the study's data */
+const cos=[['Usable',15,'were usable: on sale in India at about the price the AI gave.'],['Price was off',35,'were on sale, but at a different price.'],['Not on sale',16,'were real products that nobody could buy at the shops we checked.'],['Not found',29,"couldn't be found anywhere."]];let tall104=15;
+choose('cos',cos.map(c=>c[0]),i=>{tall104=cos[i][1];$('coN').textContent=tall104+' of 104';$('coT').textContent=cos[i][2]});
 /* made-up laptops; ranks[i] is the place of each one */
 const laps=[['Laptop A','#2743f0','₹58,000'],['Laptop B','#ff5227','₹46,000'],['Laptop C','#2a1c17','₹52,000']];
 const pris=[['Speed',[[0,'Fastest of the three, but costs the most.'],[2,'Quick enough for coding, and lighter.'],[1,'Fine for browsing and documents.']]],
@@ -372,7 +373,7 @@ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.
 document.querySelectorAll('section').forEach(e=>spy.observe(e))}
 
 /* ---------- 3D ---------- */
-const N=1080; /* 120 answers x 9 blocks each */
+const N=1080;
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const small=()=>innerWidth<=820;
 const start=()=>{
@@ -454,7 +455,7 @@ const scenes=[
  {id:'projects',at:[.54,.95,.16,.86],rot:[.16,-.5],w:15,h:14,get:()=>{const s=scenes.find(x=>x.id==='projects');s.a=icons[icon];return s},a:icons[0],
   live:(a,t)=>{if(!held&&!still){const n=Math.floor(t/2.8)%5;if(n!==icon)showIcon(n)}}},
  {id:'find',at:right,rot:[.72,-.62],w:32,h:20,a:new Float32Array(N*K),
-  live:(a,t)=>{for(let i=0;i<N;i++){const n=Math.floor(i/9),l=i%9,up=n<named120;put(a,i*K,(n%20-9.5)*1.22,(up?l*(.62+.05*Math.sin(t*1.3+(n%20)*.45+Math.floor(n/20)*.6)):l*.03)-1.6,(Math.floor(n/20)-2.5)*2.5,.98,up?.6:.2,1.5,0,0,0,up?(l===8?col.orange:col.cobalt):col.mist)}}},
+  live:(a,t)=>{for(let i=0;i<N;i++){const n=Math.floor(i/9),l=i%9,up=n<tall104,on=n<104?1:0,x=n%13,z=Math.floor(n/13);put(a,i*K,(x-6)*1.9,(up?l*(.62+.05*Math.sin(t*1.3+x*.6+z*.5)):l*.03)-1.6,(z-3.5)*1.9,1.35*on,(up?.6:.2)*on,1.35*on,0,0,0,up?(l===8?col.orange:col.cobalt):col.mist)}}},
  {id:'sort',at:left,rot:[.3,.42],w:30,h:19,a:new Float32Array(N*K),
   live:(a,t)=>{for(let i=0;i<N;i++){const r=rn[i],lane=i%3,cell=Math.floor(i/3)%9;let u=(Math.floor(i/27)/40+t*.035)%1;const x=-16+u*32,mess=1-ease((x+15)/13),fan=ease((x-1)/6),fit=ease((x+3)/4),end=ease(u*14)*ease((1-u)*14),o=i*K;
     put(a,o,x+(r[3]-.5)*2.4*(1-fit),(r[0]-.5)*(2.2+9*mess)*(1-fit)+((cell%3-1)*.82+(1-lane)*5.2*fan)*fit,(r[1]-.5)*(2+7*mess)*(1-fit)+(Math.floor(cell/3)-1)*.82*fit,.74*end,.74*end,.74*end,(r[2]*6+t*.5)*(1-fit),(r[3]*6+t*.4)*(1-fit),r[0]*6*(1-fit),x<.4?col.white:[col.cobalt,col.orange,col.ink][lane])}}},
