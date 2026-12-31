@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Anshuman Nayak</title>
-<meta name="claude:search" content="Interactive 3D portfolio website of Anshuman Nayak, a computer science graduate working across growth, operations and AI. As visitors scroll, 1,080 blocks rebuild themselves into a name, a sphere, cube and arrow, project icons, charts, a sorting line, a shrinking cube, career steps and a thank-you. Visitors can preview five projects, switch companies, send a sample request, re-rank a shortlist and regroup customers. Dark opening, light project pages, orange close. Also known as a personal site, developer portfolio or online CV.">
-<meta name="description" content="Anshuman Nayak designs and builds AI tools, automations and growth systems for business teams. Projects, experience and contact.">
+<meta name="claude:search" content="Interactive 3D portfolio website of Anshuman Nayak, a computer science graduate working across growth, operations and AI. As visitors scroll, 1,080 blocks rebuild themselves into a name, a sphere, cube and arrow, project icons, charts, a sorting line, a shrinking cube, career steps and a thank-you. Visitors can explore nine projects, change the expression of a heat-coloured face, light up a bookshelf, send a sample request, and filter all 17 projects by skill. Dark opening, light project pages, orange close. Also known as a personal site, developer portfolio or online CV.">
+<meta name="description" content="Anshuman Nayak designs and builds AI tools, automations and growth systems for business teams. 17 projects across AI, machine learning, full-stack, data and automation, with experience and contact.">
 <meta property="og:title" content="Anshuman Nayak">
 <meta property="og:description" content="I turn messy work into systems that run.">
 <meta property="og:type" content="website">
@@ -50,7 +50,7 @@ section{background:var(--paper);padding:104px max(5vw,20px) 72px;min-height:118v
 .dark{background:var(--ink);color:#fff}
 .dark .btn{background:var(--orange);color:var(--ink)}.dark .btn.ghost{background:transparent;color:#fff}
 #top,#how,#more,#say{grid-template-columns:minmax(0,1fr);align-items:end;padding-bottom:clamp(28px,5vh,52px)}
-#top,#say{min-height:100vh;min-height:100svh}#how{min-height:0;align-items:start;padding-top:48vh;padding-top:48svh}#more{min-height:106svh}
+#top,#say{min-height:100vh;min-height:100svh}#how{min-height:0;align-items:start;padding-top:48vh;padding-top:48svh}#more{min-height:0;align-items:start;padding-top:50vh;padding-top:50svh}
 #top .txt,#say .txt{max-width:1080px;width:100%;margin-inline:auto;justify-items:center;text-align:center;gap:18px}
 #top .lead,#say .lead{max-width:680px}#top .lead{color:#d9d2de}
 .row{justify-content:inherit}#top .row,#say .row{justify-content:center}
@@ -84,12 +84,12 @@ dialog[open]{display:grid;gap:clamp(14px,2.6vh,30px);align-content:safe center}
 
 #menu{list-style:none;margin:6px 0 0;padding:0;width:100%}
 #menu li{border-top:1px solid #cbc2bb}#menu li:last-child{border-bottom:1px solid #cbc2bb}
-#menu a{display:grid;gap:1px;padding:13px 16px;text-decoration:none;transition:background .25s,color .25s}
-#menu strong{font:900 21px/1.25 "Red Hat Display",sans-serif}#menu span{font-size:16px;color:var(--soft);transition:color .25s}
+#menu a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1px 16px;align-items:center;min-height:50px;padding:7px 16px;text-decoration:none;transition:background .25s,color .25s}
+#menu strong{font:900 18px/1.25 "Red Hat Display",sans-serif}#menu span{font-size:15px;line-height:1.35;color:var(--soft);transition:color .25s}
 #menu a.on{background:var(--ink);color:#fff}#menu a.on span{color:#d9d2de}
 
 .big{font:900 clamp(48px,5.4vw,78px)/1 "Red Hat Display",sans-serif;letter-spacing:-.03em}
-.facts{margin:0;display:grid;gap:10px}
+.facts{margin:4px 0;display:grid;gap:12px}
 .facts div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px}
 .facts dt{font-weight:700}.facts dd{margin:0}
 .made{font-size:16px;color:var(--soft)}.small{font-size:15px;color:var(--soft)}
@@ -106,6 +106,11 @@ dialog[open]{display:grid;gap:clamp(14px,2.6vh,30px);align-content:safe center}
 #out dt{font-size:14px;color:var(--soft)}#out dd{margin:0;font-weight:700;font-size:15px;line-height:1.3}
 .tag{position:fixed;left:0;top:0;z-index:2;font-weight:700;font-size:15px;color:#fff;background:var(--ink);padding:4px 10px;border-radius:8px;opacity:0;pointer-events:none;white-space:nowrap}
 
+.shots{display:block;width:100%}.shots img{display:block;width:100%;height:auto;border-radius:12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#all{width:100%;max-width:1160px;margin:56px auto 0;display:grid;gap:16px;scroll-margin-top:80px}#all h2{justify-self:start}
+#index{list-style:none;margin:8px 0 0;padding:0}#index li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,250px) 116px 128px;gap:4px 32px;padding:18px 0;border-top:1px solid #cbc2bb;align-items:start}#index li:last-child{border-bottom:1px solid #cbc2bb}#index li[hidden]{display:none}
+#index h3{font-size:20px}#index p{font-size:16px;line-height:1.5}#index div p{margin-top:4px;max-width:62ch}#index .mk{color:var(--soft);font-size:15px}#index .st{font-size:15px;font-weight:700}#index .st.on{color:#c2340f}#index a{font-weight:700;font-size:16px}
 .how{width:100%}.how summary{cursor:pointer;font-weight:700;min-height:44px;display:inline-flex;align-items:center;gap:10px;list-style:none}
 summary::-webkit-details-marker{display:none}
 .how summary::before,.open::before{content:"+";flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font:700 20px/1 "Red Hat Text",sans-serif;box-shadow:inset 0 0 0 2px currentColor}
@@ -125,7 +130,7 @@ summary::-webkit-details-marker{display:none}
 .open{display:inline-flex;align-items:center;gap:10px;font-weight:700;min-height:44px}
 .job.main h3{font-size:clamp(28px,3vw,38px);font-weight:900;line-height:1.08}
 .full{display:grid;gap:20px;padding-top:12px}.full h4{margin:0 0 4px;font:700 18px/1.3 "Red Hat Text",sans-serif}
-.full li::marker{color:var(--orange)}.full p,.full ul{margin:0;color:#e6e0ea}.full ul{padding-left:20px;display:grid;gap:5px}
+.full li::marker{color:var(--orange)}.full p,.full ul{margin:0;color:#e6e0ea}.full div>p+ul{margin-top:8px}.full ul{padding-left:20px;display:grid;gap:5px}
 .full .rel{background:#2a2233;border-radius:14px;padding:14px 18px;font-size:16px}
 .job.plain{padding-bottom:34px;display:grid;gap:6px}
 .kit{display:grid;gap:12px;width:100%;border-top:1px solid #4a4055;padding-top:28px}
@@ -143,7 +148,7 @@ summary::-webkit-details-marker{display:none}
  .cols{grid-template-columns:minmax(0,1fr)}dialog[open]{align-content:start}#quick header{padding:56px 0 0;gap:16px;align-items:start}#quick header img{width:84px;height:84px}
  #bar .qk{display:none}
  #work{padding-block:0 60px}.line{padding-left:28px}.job::before{left:-28px}
- .steps{grid-template-columns:minmax(0,1fr)}#how{padding-top:0}#how .steps{row-gap:36px}#how .steps>div{grid-template-rows:none;grid-row:auto}.focus{grid-template-columns:minmax(0,1fr);gap:14px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:minmax(0,1fr)}#how,#more{padding-top:0}#menu a{grid-template-columns:minmax(0,1fr);padding:10px 14px}#index li{grid-template-columns:minmax(0,1fr) auto;gap:6px 16px}#index li>div,#index .mk{grid-column:1/-1}#index a,#index li>.small{justify-self:end}#how .steps{row-gap:36px}#how .steps>div{grid-template-rows:none;grid-row:auto}.focus{grid-template-columns:minmax(0,1fr);gap:14px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}
  #bar{font-size:14px;gap:0;padding:4px 12px}#bar a{padding:0 9px}#bar a:first-child{margin-left:-6px;font-size:17px}
  @media(max-width:400px){#bar{padding-inline:8px;font-size:13px}#bar a{padding:0 6px}#bar a:first-child{font-size:15px;margin-left:0}}
  #out dl{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -161,16 +166,16 @@ summary::-webkit-details-marker{display:none}
   <h1><span class="nm">Anshuman Nayak</span> I turn messy work into systems that run</h1>
   <p class="lead">Computer Science graduate working across growth, operations and AI. I find what slows a business down, then design, build and launch the solution.</p>
   <div class="row"><a class="btn" href="#projects">Explore my projects</a><button class="btn ghost" type="button" data-quick>30-second view</button></div>
-  <dl class="strip"><div><dt>Current role</dt><dd>Founder's Office Intern, CityFurnish (YC W19)</dd></div><div><dt>Previous role</dt><dd>Software Engineer Intern, Tata Consultancy Services</dd></div><div><dt>Open to</dt><dd>Founder's Office, growth, GTM and AI roles</dd></div><div><dt>Available</dt><dd>Full time from January 2027</dd></div></dl>
+  <dl class="strip"><div><dt>Latest role</dt><dd>Founder's Office Intern, CityFurnish (YC W19)</dd></div><div><dt>Previous role</dt><dd>Software Engineer Intern, Tata Consultancy Services</dd></div><div><dt>Open to</dt><dd>Founder's Office, growth, GTM and AI roles</dd></div><div><dt>Available</dt><dd>Full time, immediately</dd></div></dl>
 </div></section>
 
 <section id="about" class="dark"><div class="txt">
   <img id="face" src="photo.jpg" width="760" height="760" alt="Anshuman Nayak in a charcoal suit and navy tie">
   <div class="me"><h2>About me</h2>
   <p class="lead">I'm a Computer Science graduate who works where business and engineering meet. I diagnose operational problems, then design and build the systems that solve them.</p>
-  <p>In the Founder's Office at CityFurnish, a Y Combinator-backed furniture rental company, I own projects from first analysis to launch. My work spans growth campaigns, automated customer journeys, partner sourcing, AI voice agent quality and reporting for the founder.</p>
-  <p>My technical foundation comes from Tata Consultancy Services, where I developed a document-based AI assistant and automated application testing, and from Solar Secure Solutions, where I built e-commerce features. I also design and launch my own AI products.</p>
-  <dl class="focus"><div><dt>Growth and operations</dt><dd>Lifecycle campaigns, customer research, process improvement and founder reporting</dd></div><div><dt>AI and automation</dt><dd>Workflow automation, AI assistants, prompt design and quality evaluation</dd></div><div><dt>Engineering</dt><dd>Python and TypeScript applications, REST APIs and automated testing</dd></div></dl></div>
+  <p>In the Founder's Office at CityFurnish, a Y Combinator-backed furniture rental company, I owned projects from first analysis to launch. My work covered delivery operations, growth campaigns, automated customer journeys, partner sourcing, AI voice agents, cost control and vendor selection.</p>
+  <p>My technical foundation comes from Tata Consultancy Services, where I developed a document-based AI assistant and automated application testing, and from Solar Secure Solutions, where I built e-commerce features. My own projects range from AI tools and computer vision to an online library and an Android app.</p>
+  <dl class="focus"><div><dt>Growth and operations</dt><dd>Lifecycle campaigns, customer research, process improvement and founder reporting</dd></div><div><dt>AI and automation</dt><dd>Workflow automation, AI assistants, computer vision and quality evaluation</dd></div><div><dt>Engineering</dt><dd>Full-stack Python and TypeScript products, data pipelines and automated testing</dd></div></dl></div>
 </div></section>
 
 <section id="how" class="dark"><div class="txt">
@@ -184,110 +189,198 @@ summary::-webkit-details-marker{display:none}
 
 <section id="projects"><div class="txt">
   <h2>Selected projects</h2>
-  <p class="lead">Five projects I designed and built. Choose one to go straight to it, or keep scrolling.</p>
+  <p class="lead">Nine projects, from idea to working software. Five are live, so you can try them now.</p>
+  <p>I choose the problem, set the goals and rules, and test the result. I use AI coding tools such as Claude Code to build faster.</p>
   <ol id="menu">
     <li><a href="#find"><strong>Sifarish</strong><span>Checks whether AI shopping advice is right</span></a></li>
-    <li><a href="#sort"><strong>AI Request Triage</strong><span>Routes every business request to the right owner</span></a></li>
-    <li><a href="#pick"><strong>BUYWISE</strong><span>Turns a shopping need into a ranked shortlist</span></a></li>
+    <li><a href="#heat"><strong>Thermal Emotion Detection</strong><span>Reads an expression from the heat of a face</span></a></li>
+    <li><a href="#shelf"><strong>Quiet Place</strong><span>A free library with 229,708 books</span></a></li>
+    <li><a href="#sort"><strong>AI Request Triage</strong><span>Routes every request to the right owner</span></a></li>
+    <li><a href="#ride"><strong>Challan Lens</strong><span>Spots missing helmets and reads plates</span></a></li>
+    <li><a href="#pick"><strong>BUYWISE</strong><span>Turns a need into a ranked shortlist</span></a></li>
+    <li><a href="#star"><strong>Nakshya</strong><span>An offline calendar and birth-chart app</span></a></li>
     <li><a href="#shrink"><strong>EdgeVision Benchmark</strong><span>Makes an AI model smaller and faster</span></a></li>
-    <li><a href="#group"><strong>Customer Segmentation Platform</strong><span>Finds customer groups inside raw sales data</span></a></li></ol>
+    <li><a href="#group"><strong>Customer Segmentation</strong><span>Finds customer groups in sales data</span></a></li></ol>
+  <a class="btn" href="#all">See all 17 projects by skill</a>
 </div></section>
 
 <section id="find"><div class="txt">
-  <p class="which">Project 1 of 5: AI product and research</p>
+  <p class="which">Project 1 of 9: AI product and research</p>
   <h2>Sifarish</h2>
   <p class="lead">People now ask AI what to buy. Sifarish checks whether the product is real and the price is right.</p>
-  <dl class="facts"><div><dt>Challenge</dt><dd>AI answers sound sure, even when a product can't be found or its price is out of date.</dd></div><div><dt>Approach</dt><dd>Asked 2 AI models 20 shopping questions in English and Hinglish, then checked 104 recommendations against real shop pages.</dd></div><div><dt>Outcome</dt><dd>Only 15 held up. With web search on, every product was real, but most prices were still off.</dd></div></dl>
+  <p>It is two things in one: a published study of how reliable AI shopping advice is in India, and a free tool where anyone can paste an AI's answer and see the facts for each product it recommends.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>AI answers sound sure, even when a product can't be found or its price is out of date.</dd></div><div><dt>Approach</dt><dd>Asked 2 AI models 20 shopping questions in English and Hinglish, with and without web search, then checked 104 of their recommendations against real shop pages.</dd></div><div><dt>Outcome</dt><dd>Only 15 held up. With web search on, every product checked was real, but most prices were still off.</dd></div><div><dt>Skills</dt><dd>Research design, AI evaluation, Python APIs, data checking, clear reporting</dd></div></dl>
   <div class="try" role="group" aria-label="Choose a result" id="cos"></div>
   <div aria-live="polite"><div class="big" id="coN">15 of 104</div><p id="coT">were usable: on sale in India at about the price the AI gave.</p></div>
   <p class="small"><span class="d3">Each stack is one checked recommendation. The tall ones had the result you chose. </span>A small sample from December 2026.</p>
-  <details class="how"><summary>How it works</summary><ol><li>20 everyday shopping questions go to the AI models, in English and Hinglish, with and without web search.</li><li>Code reads each product and price, and picks at random which ones to check.</li><li>An AI assistant finds the shop page, and I confirm or correct every result.</li><li>On the live site, anyone can paste an AI's answer or ask a question, and see the facts for each product.</li></ol><p>Every raw answer is public, and more than 400 automated tests cover the project. It grew out of my earlier study of how 6 AI and search platforms recommend software companies. <a href="https://typewise-findability-engine-x5ktxxemynmcpa5ds4tg6l.streamlit.app/">See that study's dashboard</a>.</p></details>
+  <details class="how" open><summary>How it works</summary><ol><li>20 everyday shopping questions go to the AI models, in English and Hinglish, with and without web search.</li><li>Code reads each product and price from the answers, and picks at random which ones to check.</li><li>An AI assistant finds the shop page, and I confirm or correct every result.</li><li>On the live site, anyone can paste an AI's answer or ask a question, and see the facts for each product.</li></ol><p>Every raw answer is public, and more than 400 automated tests cover the project. It grew out of my earlier study of how 6 AI and search platforms recommend software companies. <a href="https://typewise-findability-engine-x5ktxxemynmcpa5ds4tg6l.streamlit.app/">See that study's dashboard</a>.</p></details>
   <p class="made">Built with Python, FastAPI, JavaScript, Gemini and Groq.</p>
   <div class="row"><a class="btn" href="https://anshuman7183.github.io/sifarish/">Try it live</a><a class="btn ghost" href="https://github.com/Anshuman7183/sifarish">View on GitHub</a></div>
   <p class="small">The live checker can take about a minute to wake up.</p>
 </div></section>
 
+<section id="heat" class="right"><div class="txt">
+  <p class="which">Project 2 of 9: machine learning</p>
+  <h2>Thermal Facial Emotion Detection</h2>
+  <p class="lead">Can a computer read an expression from the heat of a face? I trained a model and tested it only on people it had never seen.</p>
+  <p>A thermal camera sees warmth instead of light, so it works in the dark and shows less of who a person is. This research demo takes a thermal picture of one face and tells whether the person is acting neutral, happy or surprised. The site also counts how many people in a class video face the front, as totals only.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>An easy test made an earlier model look 91% right. On people it had never seen, it was right only 53% of the time.</dd></div><div><dt>Approach</dt><dd>Found what was giving the answers away, removed it, then retrained on 1,690 pictures of 122 people. Every person was kept out of training when they were tested.</dd></div><div><dt>Outcome</dt><dd>76% right across three acted expressions, averaged over 122 people. Always giving the same answer scores 34%.</dd></div><div><dt>Skills</dt><dd>Model training, fair testing, finding data leaks, running AI in the browser, full-stack development</dd></div></dl>
+  <div class="try" role="group" aria-label="Choose an expression" id="mood"></div>
+  <div aria-live="polite"><div class="big" id="moN">69%</div><p id="moT">of the neutral pictures were read correctly.</p></div>
+  <p class="small"><span class="d3">The face is a drawing made of blocks, coloured like a heat picture. </span>These three shares count every picture once. The 76% above is the average per person.</p>
+  <details class="how" open><summary>How it works</summary><ol><li>The picture is cropped to the head. A printed date strip is cut off first, because that strip alone gave away 62% of the answers.</li><li>I took an image network already trained on faces (EfficientNet-B0) and retrained its last layers on thermal pictures in PyTorch.</li><li>The test runs ten times. Each time, one group of people is held back, and the model is scored only on them.</li><li>The finished model runs inside the visitor's browser, so no picture ever leaves the device.</li><li>Teachers can sign in, save class totals for a lesson and open a report.</li></ol><p>More than 300 automated tests cover the website and the server. The head counter uses an existing open model. Another model of mine, for spotting lowered heads, missed the target I had set in advance, so I left it out. This is a research demo and is not meant for use in schools.</p></details>
+  <p class="made">Built with Python, PyTorch, MLflow, ONNX Runtime, FastAPI, PostgreSQL, React and TypeScript.</p>
+  <div class="row"><a class="btn" href="https://thermal-facial-emotion-detection.vercel.app">Try it live</a><a class="btn ghost" href="https://github.com/Anshuman7183/thermal-facial-emotion-detection">View on GitHub</a></div>
+</div></section>
+
+<section id="shelf"><div class="txt">
+  <p class="which">Project 3 of 9: full-stack product</p>
+  <h2>Quiet Place</h2>
+  <p class="lead">A free online library. Search 229,708 books, read most of them on the site, and keep a shelf without an account.</p>
+  <p>Classic books are free, but they sit on different websites with different catalogues. Quiet Place brings them together in one calm place, with summaries, genres, a timeline of writers, similar books and a reader that remembers your page.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>Two huge catalogues describe the same kind of books in different ways, with duplicates, missing details and different copyright rules.</dd></div><div><dt>Approach</dt><dd>Built a data pipeline that joins and cleans both catalogues, and tests every load on a copy before it reaches readers.</dd></div><div><dt>Outcome</dt><dd>One searchable library with filters for genre, language and author, running entirely on free hosting plans.</dd></div><div><dt>Skills</dt><dd>Full-stack development, database design, data pipelines, search, product design</dd></div></dl>
+  <div class="try" role="group" aria-label="Choose a group of books" id="lib"></div>
+  <div aria-live="polite"><div class="big" id="liN">229,708</div><p id="liT">free books to search, filter and keep on a shelf.</p></div>
+  <p class="small d3">Each book on this shelf stands for about 640 real ones.</p>
+  <details class="how" open><summary>How it works</summary><ol><li>A Python pipeline, run by GitHub Actions, collects the catalogues of Project Gutenberg and the Internet Archive.</li><li>It joins and cleans them, adds genres and summaries, and rehearses each load on a copy of the database.</li><li>A copyright rule decides which Gutenberg books may open on the site. The others only link to their source.</li><li>The website reads the database directly, so it keeps working even when the other services are asleep.</li><li>A book's text is fetched only when someone presses Read, then cleaned and shown in the site's own reader.</li></ol><p>More than 600 automated tests cover the project. The first broad search can take about four seconds, because everything runs on a small free database.</p></details>
+  <p class="made">Built with Next.js, React, TypeScript, Tailwind CSS, PostgreSQL (Supabase), FastAPI, Python and GitHub Actions.</p>
+  <div class="row"><a class="btn" href="https://quiet-place-eight.vercel.app">Visit the library</a><a class="btn ghost" href="https://github.com/Anshuman7183/quiet-place">View on GitHub</a></div>
+</div></section>
+
 <section id="sort" class="right"><div class="txt">
-  <p class="which">Project 2 of 5: workflow automation</p>
+  <p class="which">Project 4 of 9: workflow automation</p>
   <h2>AI Request Triage</h2>
   <p class="lead">An automated front desk for business requests. It reads each message, then assigns an owner, a priority and a deadline.</p>
-  <dl class="facts"><div><dt>Challenge</dt><dd>AI steps can fail quietly, and important requests get lost.</dd></div><div><dt>Approach</dt><dd>Combined AI classification with fixed business rules, plus a human fallback when the AI fails.</dd></div><div><dt>Outcome</dt><dd>Handled all 10 test requests correctly, including when the AI was unavailable.</dd></div></dl>
+  <p>In a growing company, sales questions, support issues and internal requests all land in the same inbox. This workflow reads each one, decides what it is, sends it to the right team on Slack or email, and keeps a record. If the AI is unsure or offline, a person gets the request instead.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>AI steps can fail quietly, and important requests get lost.</dd></div><div><dt>Approach</dt><dd>Combined AI classification with fixed business rules, plus a human fallback when the AI fails.</dd></div><div><dt>Outcome</dt><dd>Handled all 10 test requests correctly, including when the AI was unavailable.</dd></div><div><dt>Skills</dt><dd>Process design, workflow automation, AI guardrails, system integration, testing</dd></div></dl>
   <div class="try" role="group" aria-label="Send a sample request" id="try"></div>
   <div id="out" aria-live="polite"></div>
   <p class="small">Choose a message to send it through. This is a simplified demo with sample requests.</p>
-  <details class="how"><summary>How it works</summary><ol><li>Each request is validated on arrival. If key details are missing, it's returned straight away.</li><li>Basic personal details are redacted, and duplicate requests are caught.</li><li>Gemini classifies the request into a fixed format. A broken reply gets one repair attempt.</li><li>Written rules, not the AI, decide the owner, priority and deadline.</li><li>The result is saved in Supabase, logged in Google Sheets, and sent through Slack and Gmail.</li></ol><p>If Gemini is down or over its limit, the request goes to a person. The test set has 7 valid requests and 3 broken ones.</p></details>
-  <p class="made">Built with n8n, Gemini, Supabase and Python.</p>
-  <a class="btn" href="https://github.com/Anshuman7183/AI-Workflowops-Triage-System">View on GitHub</a>
+  <details class="how" open><summary>How it works</summary><ol><li>Each request is validated on arrival. If key details are missing, it's returned straight away.</li><li>Basic personal details are redacted, and duplicate requests are caught.</li><li>Gemini classifies the request into a fixed format. A broken reply gets one repair attempt.</li><li>Written rules, not the AI, decide the owner, priority and deadline.</li><li>The result is saved in Supabase, logged in Google Sheets, and sent through Slack and Gmail.</li></ol><p>If Gemini is down or over its limit, the request goes to a person. The test set has 7 valid requests and 3 broken ones.</p></details>
+  <p class="made">Built with n8n, Gemini, Supabase (PostgreSQL), Google Sheets, Slack, Gmail and Python.</p>
+  <div class="row"><a class="btn" href="https://github.com/Anshuman7183/AI-Workflowops-Triage-System">View on GitHub</a></div>
 </div></section>
 
-<section id="pick"><div class="txt">
-  <p class="which">Project 3 of 5: AI product</p>
+<section id="ride"><div class="txt">
+  <p class="which">Project 5 of 9: computer vision</p>
+  <h2>Challan Lens</h2>
+  <p class="lead">Finds motorcycle riders without a helmet and reads Indian number plates, right inside the browser.</p>
+  <p>A challan is an Indian traffic fine. Choose a photo, and the demo marks each rider, shows whether they wear a helmet, and reads the plate if a rule is broken. The full version also checks videos, and gives an officer a screen to confirm or reject every alert.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>The first version worked on test pictures, but wrongly flagged 91 of 652 helmets on real Indian roads, where riders are mostly seen from behind.</dd></div><div><dt>Approach</dt><dd>Added a step that finds the head first and only then checks for a helmet, and tested it on roads left out of training.</dd></div><div><dt>Outcome</dt><dd>Wrong flags fell from 91 to 17. Exact reading of two-line number plates rose from 70% to 84%.</dd></div><div><dt>Skills</dt><dd>Computer vision, classifier training, error analysis, model compression, browser AI</dd></div></dl>
+  <div class="try" role="group" aria-label="Choose a version" id="hel"></div>
+  <div aria-live="polite"><div class="big" id="heN">17 of 652</div><p id="heT">helmets are wrongly flagged as missing by the current version.</p></div>
+  <p class="small"><span class="d3">Each moving block is one helmet from the road pictures. Orange blocks were flagged by mistake. </span>Pictures from Jodhpur and Chennai.</p>
+  <details class="how" open><summary>How it works</summary><ol><li>An open model finds people and vehicles, and position rules decide who is sitting on which bike.</li><li>Two small classifiers, trained for this project, find the head and then check for a helmet.</li><li>Only if a rule is broken, another open model finds the number plate and reads it.</li><li>The reading is matched against the legal format of Indian plates. In doubt, it stays empty and a person types it.</li><li>A person confirms or rejects each alert. Nothing is sent automatically.</li></ol><p>Photos never leave your device, and more than 120 automated tests run on every change. It still misses many riders without a helmet, mostly in dark pictures, so it is a demo and not a tool for the police.</p></details>
+  <p class="made">Built with Python, FastAPI, OpenCV, ONNX Runtime, DINOv2, JavaScript and GitHub Actions.</p>
+  <div class="row"><a class="btn" href="https://anshuman7183.github.io/challan-lens/">Try it live</a><a class="btn ghost" href="https://github.com/Anshuman7183/challan-lens">View on GitHub</a></div>
+</div></section>
+
+<section id="pick" class="right"><div class="txt">
+  <p class="which">Project 6 of 9: AI product</p>
   <h2>BUYWISE shopping assistant</h2>
   <p class="lead">Describe what you need in English, Hindi or Hinglish, and get a ranked shortlist with clear reasons and trade-offs.</p>
-  <dl class="facts"><div><dt>Challenge</dt><dd>Generic "best product" lists ignore your budget and priorities.</dd></div><div><dt>Approach</dt><dd>Built a full-stack AI assistant that turns a request into a budget, a purpose and a ranking.</dd></div></dl>
+  <p>Type a sentence such as a laptop for college under a set budget, and BUYWISE works out the product, the budget and what matters to you. It then ranks the options, says why each one fits and what you give up, and lets you compare or ask follow-up questions.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>Generic "best product" lists ignore your budget and priorities.</dd></div><div><dt>Approach</dt><dd>Let the AI understand the request, and let tested code do the ranking, so every result can be explained.</dd></div><div><dt>Outcome</dt><dd>A live demo. In a test with 20 new questions, it read the product and budget correctly in all 15 shopping requests.</dd></div><div><dt>Skills</dt><dd>Product design, full-stack development, prompt design, multilingual AI, automated testing</dd></div></dl>
   <div class="try" role="group" aria-label="What matters most" id="pri"></div>
   <ol class="card" id="list" aria-live="polite"></ol>
   <p class="small">Choose what matters most and watch the ranking change, or open the full app and type your own request, even in Hinglish.</p>
-  <details class="how"><summary>How it works</summary><ol><li>You describe what you need in your own words.</li><li>Gemini turns it into a product, a budget and must-haves.</li><li>Tested code, not the AI, ranks what fits. If something can't be checked, it says so.</li><li>You can compare the finalists and ask follow-up questions.</li></ol><p>The website and server share one set of data rules, and more than 400 automated tests cover both. The live demo runs on sample products.</p></details>
-  <p class="made">Built with TypeScript, React, Node.js, LangGraph and Gemini.</p>
+  <details class="how" open><summary>How it works</summary><ol><li>You describe what you need in your own words.</li><li>Gemini turns it into a product, a budget and must-haves.</li><li>Tested code, not the AI, ranks what fits. If something can't be checked, it says so.</li><li>You can compare the finalists and ask follow-up questions.</li></ol><p>The website and server share one set of data rules, and more than 400 automated tests cover both. The live demo runs on 150 sample products, not real shop listings.</p></details>
+  <p class="made">Built with TypeScript, React, Node.js, Express, LangGraph, Gemini and Docker.</p>
   <div class="row"><a class="btn" href="https://buywise-web-staging.onrender.com">Try it live</a><a class="btn ghost" href="https://github.com/Anshuman7183/BUYWISE">View on GitHub</a></div>
   <p class="small">The first search can take about a minute while the free server wakes up.</p>
 </div></section>
 
+<section id="star"><div class="txt">
+  <p class="which">Project 7 of 9: Android app</p>
+  <h2>Nakshya</h2>
+  <p class="lead">A traditional Indian calendar and birth-chart app that works completely offline, in four languages.</p>
+  <p>Many Indian families check a printed almanac for festivals, fasts and good hours, and ask an astrologer to explain a birth chart. Nakshya puts both on a phone: a calendar in Odia, Hindi and English, and a birth-chart reading written in plain words. There is no account, no tracking and no internet permission.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>Fit a full almanac, exact planet positions and long written readings into one app that never needs a connection.</dd></div><div><dt>Approach</dt><dd>Put the whole calculation engine inside the app, and based the readings on rules from classic Indian texts.</dd></div><div><dt>Status</dt><dd>The app is finished. Its launch on Google Play is being prepared.</dd></div><div><dt>Skills</dt><dd>Product ownership, mobile apps, calculation engines, multilingual design, subscriptions, release testing</dd></div></dl>
+  <div class="try" role="group" aria-label="Choose a part of the app" id="nak"></div>
+  <p id="naT" aria-live="polite"></p>
+  <a class="shots" href="nakshya.jpg"><img src="nakshya.jpg" width="1500" height="860" loading="lazy" alt="Three screens of Nakshya: the January 2027 calendar, a birth-chart reading in plain words, and a birth chart with one house highlighted"></a>
+  <p class="small">Screens from the app, with a made-up test person.</p>
+  <details class="how" open><summary>How it works</summary><ol><li>You enter a birth date, time and place. They stay on your phone.</li><li>The engine calculates the positions of the Sun, Moon and planets, 16 charts and the life periods.</li><li>Rules taken from classic books turn the chart into a reading in English, Hindi, Hinglish or Odia.</li><li>An Ask screen finds the answer to a question inside that reading. No online AI is involved.</li><li>The calendar covers 2026 to 2030, with festivals, fasts, eclipses and sunrise for your own town.</li></ol><p>About 2,850 engine tests and 139 Android tests pass. I also tested the astrology itself on 334 real events, and it did no better than chance. So the app presents a tradition and never claims to predict the future.</p></details>
+  <p class="made">Built with Java, Android Studio, Python, JavaScript, WebAssembly and Google Play Billing.</p>
+  <div class="row"><a class="btn" href="mailto:anshuman.nayak7183@gmail.com?subject=Nakshya%20demo">Ask me for a demo</a></div>
+</div></section>
+
 <section id="shrink" class="right"><div class="txt">
-  <p class="which">Project 4 of 5: machine learning</p>
+  <p class="which">Project 8 of 9: machine learning</p>
   <h2>EdgeVision Benchmark</h2>
   <p class="lead">How far can you compress an AI model before it loses accuracy? I trained one and tested it.</p>
-  <dl class="facts"><div><dt>Challenge</dt><dd>AI models must be small and fast to run on everyday devices.</dd></div><div><dt>Approach</dt><dd>Trained an image classifier, then benchmarked a faster version and a compressed one.</dd></div><div><dt>Outcome</dt><dd>Reduced model size by 73% with almost no loss in accuracy.</dd></div></dl>
+  <p>A smaller model costs less to run and can work on a phone or a cheap device. This project compares three versions of the same image classifier, the original, a faster format and a compressed one, on size, speed and accuracy, all on the same computer.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>AI models must be small and fast to run on everyday devices.</dd></div><div><dt>Approach</dt><dd>Trained an image classifier, then benchmarked a faster version and a compressed one.</dd></div><div><dt>Outcome</dt><dd>Reduced model size by 73% with almost no loss in accuracy.</dd></div><div><dt>Skills</dt><dd>Model training, optimisation, benchmarking, deployment with Docker</dd></div></dl>
   <div class="try" role="group" aria-label="Choose a version" id="vers"></div>
   <div aria-live="polite" style="width:100%"><dl class="stats" id="ev"></dl></div>
   <p class="small"><span class="d3">The outline shows the original size. </span>Typical time for one image on a CPU. Accuracy on 1,000 test images.</p>
-  <details class="how"><summary>How it works</summary><ol><li>I trained a small image classifier in PyTorch on the public CIFAR-10 dataset.</li><li>I exported it to ONNX, a faster format, and verified that it gave the same answers.</li><li>I compressed it from 32-bit to 8-bit numbers.</li><li>I timed all three versions on the same CPU.</li></ol><p>The compressed version is the smallest, but the ONNX version is the fastest. I also served the model through NVIDIA Triton in Docker and found that running it directly was quicker for one small model.</p></details>
+  <details class="how" open><summary>How it works</summary><ol><li>I trained a small image classifier in PyTorch on the public CIFAR-10 dataset.</li><li>I exported it to ONNX, a faster format, and verified that it gave the same answers.</li><li>I compressed it from 32-bit to 8-bit numbers.</li><li>I timed all three versions on the same CPU.</li></ol><p>The compressed version is the smallest, but the ONNX version is the fastest. I also served the model through NVIDIA Triton in Docker and found that running it directly was quicker for one small model.</p></details>
   <p class="made">Built with PyTorch, ONNX Runtime, NVIDIA Triton, Docker and GitHub Actions.</p>
-  <a class="btn" href="https://github.com/Anshuman7183/EdgeVision-Benchmark">View on GitHub</a>
+  <div class="row"><a class="btn" href="https://github.com/Anshuman7183/EdgeVision-Benchmark">View on GitHub</a></div>
 </div></section>
 
 <section id="group"><div class="txt">
-  <p class="which">Project 5 of 5: data science</p>
+  <p class="which">Project 9 of 9: data science</p>
   <h2>Customer Segmentation Platform</h2>
   <p class="lead">Upload a sales file, and it finds the natural customer groups hidden inside.</p>
-  <dl class="facts"><div><dt>Challenge</dt><dd>Raw sales data doesn't show which customers are loyal, leaving or high value.</dd></div><div><dt>Approach</dt><dd>Built a tool that runs three grouping methods and scores each one automatically.</dd></div><div><dt>Outcome</dt><dd>The method with the best score put almost everyone in one group, so I compare usefulness as well as score.</dd></div></dl>
+  <p>A business can't treat every customer the same way, but a raw sales export doesn't say who is loyal, who has stopped buying and who spends the most. This tool groups customers by how recently, how often and how much they buy, and draws the groups on a chart.</p>
+  <dl class="facts"><div><dt>Challenge</dt><dd>Raw sales data doesn't show which customers are loyal, leaving or high value.</dd></div><div><dt>Approach</dt><dd>Built a tool that runs three grouping methods on 541,909 real sales rows and scores each one automatically.</dd></div><div><dt>Outcome</dt><dd>The method with the best score put almost everyone in one group, so I compare usefulness as well as score.</dd></div><div><dt>Skills</dt><dd>Data cleaning, customer analysis, machine learning, turning results into decisions</dd></div></dl>
   <div class="try" role="group" aria-label="Choose a grouping method" id="ways"></div>
   <div aria-live="polite" style="width:100%"><ul class="card" id="grp"></ul></div>
   <p class="small"><span class="d3">Each block stands for about 4 real, anonymous customers. </span>The number on each button is its score, out of 1.</p>
-  <details class="how"><summary>How it works</summary><ol><li>It reads and cleans a sales file. I used 541,909 rows from a UK online shop, a public dataset.</li><li>For each customer, it calculates days since the last order, items bought and total spend.</li><li>It runs KMeans, DBSCAN and Agglomerative clustering on those three measures.</li><li>It scores how clearly the groups separate, then charts them.</li></ol><p>DBSCAN scored highest because it only pulled out 30 unusual customers. KMeans scored lower but separated 1,102 people who had stopped buying, which a business can act on.</p></details>
+  <details class="how" open><summary>How it works</summary><ol><li>It reads and cleans a sales file. I used 541,909 rows from a UK online shop, a public dataset.</li><li>For each customer, it calculates days since the last order, items bought and total spend.</li><li>It runs KMeans, DBSCAN and Agglomerative clustering on those three measures.</li><li>It scores how clearly the groups separate, then charts them.</li></ol><p>DBSCAN scored highest because it only pulled out 30 unusual customers. KMeans scored lower but separated 1,102 people who had stopped buying, which a business can act on.</p></details>
   <p class="made">Built with Python, FastAPI, scikit-learn and pandas.</p>
-  <a class="btn" href="https://github.com/Anshuman7183/Automl-clustering-intelligence-platform">View on GitHub</a>
+  <div class="row"><a class="btn" href="https://github.com/Anshuman7183/Automl-clustering-intelligence-platform">View on GitHub</a></div>
 </div></section>
 
 <section id="more"><div class="txt">
-  <h2>More projects</h2>
+  <h2>Everything I've built</h2>
   <div class="steps">
-    <div><h3>PDF chatbot</h3><p>Answers questions from any PDF. The AI runs on your own computer, so the file stays private.</p><p class="small">Python, LangChain, ChromaDB, Ollama</p><a href="https://github.com/Anshuman7183/RAG-AI-chatbot">View the chatbot</a></div>
-    <div><h3>Movie recommender</h3><p>Recommends five similar films from about 4,800, and compares five rating-prediction models.</p><p class="small">Python, scikit-learn, XGBoost, Streamlit</p><a href="https://github.com/Anshuman7183/Recommendation-system-">View the recommender</a></div>
-    <div><h3>Hotel booking tests</h3><p>Automates a full guest booking on a practice hotel site, with a screenshot of any failed step.</p><p class="small">TypeScript, Playwright, Cucumber</p><a href="https://github.com/Anshuman7183/ARP-Testing">View the tests</a></div></div>
+    <div><h3>AI and machine learning</h3><p>Assistants, document search, computer vision, and models I trained and tested on data they had never seen.</p></div>
+    <div><h3>Products people can use</h3><p>Five live websites, plus an Android app that is being prepared for Google Play.</p></div>
+    <div><h3>Automation and testing</h3><p>Workflows that remove manual work, and test suites that catch mistakes before launch.</p></div></div>
+  <div id="all"><h2>All 17 projects</h2><p>Choose a skill to see the projects that use it.</p>
+  <div class="try" role="group" aria-label="Filter projects by skill" id="skill"></div>
+  <ul id="index"><li data-k="ai data full"><div><h3>Sifarish</h3><p>Tests AI shopping advice against real shop pages, and lets anyone check an answer.</p></div><p class="mk">Python, FastAPI, JavaScript, Gemini</p><p class="st on">Live</p><a href="#find">Read more<span class="vh">: Sifarish</span></a></li>
+    <li data-k="ml full"><div><h3>Thermal Facial Emotion Detection</h3><p>Reads an acted expression from a thermal picture. Tested on 122 people it had never seen.</p></div><p class="mk">PyTorch, ONNX, FastAPI, React</p><p class="st on">Live</p><a href="#heat">Read more<span class="vh">: Thermal Facial Emotion Detection</span></a></li>
+    <li data-k="full data"><div><h3>Quiet Place</h3><p>Joins two catalogues into one searchable library of 229,708 free books, most of them readable on the site.</p></div><p class="mk">Next.js, TypeScript, PostgreSQL, Python</p><p class="st on">Live</p><a href="#shelf">Read more<span class="vh">: Quiet Place</span></a></li>
+    <li data-k="ml full"><div><h3>Challan Lens</h3><p>Finds riders without a helmet and reads Indian number plates in the browser.</p></div><p class="mk">Python, ONNX, DINOv2, JavaScript</p><p class="st on">Live</p><a href="#ride">Read more<span class="vh">: Challan Lens</span></a></li>
+    <li data-k="ai full"><div><h3>BUYWISE</h3><p>A shopping assistant that understands English, Hindi and Hinglish.</p></div><p class="mk">React, TypeScript, Node.js, Gemini</p><p class="st on">Live demo</p><a href="#pick">Read more<span class="vh">: BUYWISE</span></a></li>
+    <li data-k="app"><div><h3>Nakshya</h3><p>An offline Android app with an Indian calendar and birth-chart readings in four languages.</p></div><p class="mk">Java, Python, JavaScript, WebAssembly</p><p class="st">Launch in preparation</p><a href="#star">Read more<span class="vh">: Nakshya</span></a></li>
+    <li data-k="auto ai"><div><h3>AI Request Triage</h3><p>Reads business requests and gives each one an owner, a priority and a deadline.</p></div><p class="mk">n8n, Gemini, Supabase, Python</p><p class="st">Code</p><a href="#sort">Read more<span class="vh">: AI Request Triage</span></a></li>
+    <li data-k="ml"><div><h3>EdgeVision Benchmark</h3><p>Compares three versions of an image classifier on size, speed and accuracy.</p></div><p class="mk">PyTorch, ONNX, Triton, Docker</p><p class="st">Code</p><a href="#shrink">Read more<span class="vh">: EdgeVision Benchmark</span></a></li>
+    <li data-k="data ml"><div><h3>Customer Segmentation Platform</h3><p>Groups 4,372 customers by how recently, how often and how much they buy.</p></div><p class="mk">Python, scikit-learn, FastAPI</p><p class="st">Code</p><a href="#group">Read more<span class="vh">: Customer Segmentation Platform</span></a></li>
+    <li data-k="data"><div><h3>AI search visibility study</h3><p>Measured how 6 AI and search platforms recommend software companies across 120 answers, and turned the gaps into 16 growth ideas for one of them.</p></div><p class="mk">Python, Streamlit</p><p class="st">Dashboard</p><a href="https://typewise-findability-engine-x5ktxxemynmcpa5ds4tg6l.streamlit.app/">Open dashboard<span class="vh">: AI search visibility study</span></a></li>
+    <li data-k="auto ai full"><div><h3>Job search engine</h3><p>My own tool. It collects openings from more than 50 hiring systems and job sites every day, scores each one against my profile, and tracks applications.</p></div><p class="mk">Python, JavaScript, GitHub Actions, Gemini, Redis</p><p class="st">Private</p><span class="small">Shown on request</span></li>
+    <li data-k="ai full"><div><h3>AI support assistant</h3><p>A customer support chat for a sample online shop. It remembers the conversation, answers from the shop's policies, and gives a clear message if the AI is down. Built as a technical assignment.</p></div><p class="mk">React, Express, PostgreSQL, Redis, Gemini</p><p class="st">Code</p><a href="https://github.com/Anshuman7183/SPUR-AI-SUPPORT-ASSISTANT">View code<span class="vh">: AI support assistant</span></a></li>
+    <li data-k="ai"><div><h3>AI career assistant</h3><p>Four AI agents, for skills, jobs, interviews and resumes, each search their own data and combine the answer. Everything runs on your own computer.</p></div><p class="mk">LangGraph, LangChain, ChromaDB, Ollama</p><p class="st">Code</p><a href="https://github.com/Anshuman7183/AI-Career-Assistant">View code<span class="vh">: AI career assistant</span></a></li>
+    <li data-k="app ai"><div><h3>SemanticPilot</h3><p>A prototype plugin for JetBrains code editors. It reads the code around the cursor and suggests the next lines in grey, which you accept with the Tab key.</p></div><p class="mk">Kotlin, IntelliJ SDK, FastAPI, Gemini</p><p class="st">Code</p><a href="https://github.com/Anshuman7183/SemanticPilot-Project">View code<span class="vh">: SemanticPilot</span></a></li>
+    <li data-k="ai"><div><h3>PDF chatbot</h3><p>Answers questions from any PDF you upload. The AI runs on your own computer, so the file stays private.</p></div><p class="mk">Python, LangChain, ChromaDB, Ollama</p><p class="st">Code</p><a href="https://github.com/Anshuman7183/RAG-AI-chatbot">View code<span class="vh">: PDF chatbot</span></a></li>
+    <li data-k="ml data"><div><h3>Movie recommender</h3><p>Suggests five similar films from about 4,800, and compares five models that predict ratings.</p></div><p class="mk">Python, scikit-learn, XGBoost, Streamlit</p><p class="st">Code</p><a href="https://github.com/Anshuman7183/Recommendation-system-">View code<span class="vh">: Movie recommender</span></a></li>
+    <li data-k="auto"><div><h3>Hotel booking tests</h3><p>Automates a full guest booking on a practice hotel site, from dates to confirmation, with a screenshot of any failed step.</p></div><p class="mk">TypeScript, Playwright, Cucumber</p><p class="st">Code</p><a href="https://github.com/Anshuman7183/ARP-Testing">View code<span class="vh">: Hotel booking tests</span></a></li></ul></div>
 </div></section>
 
 <section id="work" class="dark"><div class="txt">
   <h2>Experience</h2>
   <p class="lead">Business and engineering roles, most recent first.</p>
   <div class="line">
-    <details class="job main" open><summary><small>Aug to Dec 2026, Gurugram</small><h3>Founder's Office Intern, CityFurnish</h3><p class="lead">Owned projects across growth, customer lifecycle automation, partnerships, AI quality and founder support at a Y Combinator-backed furniture and appliance rental company.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>Growth campaigns</h4><ul><li>Led referral, repeat-order and AutoPay campaigns across WhatsApp, push and email, from audience selection to post-launch analysis.</li><li>Segmented AutoPay customers into five groups by barrier to adoption, and tailored the message to each.</li><li>Ran A/B tests on messaging and tracked clicks, adoption and conversion.</li></ul></div><div><h4>Customer lifecycle automation</h4><ul><li>Managed automated CRM journeys covering onboarding, payments, referrals, extensions, cancellations and collections.</li><li>Redesigned early overdue-payment communication and the milestones in the loyalty programme.</li><li>Analysed messaging spend by journey to support cost control.</li></ul></div><div><h4>Partner sourcing tool</h4><ul><li>Built a lead-sourcing system with Google Sheets, Apps Script and AI coding tools, replacing manual research.</li><li>Organised the results into an outreach-ready partner database covering multiple cities.</li></ul></div><div><h4>Customer experience and AI quality</h4><ul><li>Spoke with customers and tested the order journey end to end, turning friction points into clear requirements for product and engineering.</li><li>Audited AI chatbot and voice agent conversations for incorrect answers and missed handovers.</li><li>Rewrote voice agent scripts to improve clarity, accuracy and escalation.</li></ul></div><div><h4>Founder's Office</h4><ul><li>Prepared performance reports on referrals, payments and order recovery, with recommendations for the founder.</li><li>Researched and compared technology vendors, and recommended a pilot.</li><li>Worked with operations, data and engineering teams to move fixes forward.</li></ul></div><p><strong>Tools:</strong> SagePilot, GA4, Metabase, Google Sheets, Apps Script, Claude</p></div></details>
-    <details class="job"><summary><small>Aug to Oct 2026, alongside CityFurnish</small><h3>Sales Development Representative, DNote Arka</h3><p class="lead">Outbound sales development for a B2B AI workspace built for startups.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>Account research</h4><ul><li>Identified and prioritised target startups that fit the product.</li><li>Mapped decision-makers to the use cases most relevant to them.</li></ul></div><div><h4>Outreach</h4><ul><li>Wrote outbound messages tailored to each account.</li><li>Captured customer requirements and managed follow-ups.</li></ul></div></div></details>
-    <details class="job"><summary><small>Apr to Jun 2026</small><h3>Software Engineer Intern, Tata Consultancy Services</h3><p class="lead">AI application development and test automation for web applications and APIs, working in an Agile team.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>AI development</h4><ul><li>Developed a retrieval-augmented (RAG) career assistant with LangChain, ChromaDB, Ollama and FastAPI.</li><li>Grounded its answers in source documents, so responses come from the knowledge base rather than guesswork.</li></ul></div><div><h4>Test automation</h4><ul><li>Automated end-to-end browser tests with TypeScript, Playwright and Cucumber.</li><li>Validated REST APIs and performed regression testing.</li><li>Reproduced defects and tracked them to resolution in Jira.</li></ul></div></div></details>
-    <details class="job"><summary><small>Sep to Dec 2024</small><h3>Software Engineer Intern, Solar Secure Solutions</h3><p class="lead">Full-stack development for an e-commerce platform, from customer login to order tracking.</p><span class="open">Key responsibilities</span></summary><div class="full"><div><h4>E-commerce features</h4><ul><li>Developed authentication, product catalogue and cart features.</li><li>Built the ordering and order-tracking flow.</li></ul></div><div><h4>Engineering</h4><ul><li>Built server-side functionality and REST APIs with Python, Flask and SQL.</li><li>Connected them to a JavaScript front end.</li></ul></div></div></details>
-    <div class="job plain"><small>2022 to 2026</small><h3>B.Tech in Computer Science, VIT Bhopal University</h3><p>Tech Lead, Software Development Club.</p></div>
+    <details class="job main" open><summary><small>Aug to Dec 2026, Gurugram</small><h3>Founder's Office Intern, CityFurnish</h3><p class="lead">CityFurnish rents furniture and appliances to homes across India's big cities, and is backed by Y Combinator (W19). I worked directly with the founder and owned projects across operations, growth, partnerships, AI quality and cost control.</p><span class="open">Details</span></summary><div class="full"><div><h4>Delivery operations and scheduling</h4><p>Before a delivery, customers confirm their slot through automatic messages and an AI phone call. I made sure both matched how the operations team really works.</p><ul><li>Mapped the full scheduling process with operations, and found where messages, calls and daily work didn't line up.</li><li>Closed the gaps in the message journeys, and checked that messages actually reached customers.</li><li>Rewrote the AI call script, because many people hung up before they knew who was calling. More customers then confirmed their slot.</li></ul></div><div><h4>Referral programme</h4><p>Happy customers are the best way to win new ones, but few were sharing their invite.</p><ul><li>Listened to calls, phoned customers for feedback and audited every message in the journey.</li><li>Traced the funnel from first visit to order, and found that sharing was the biggest drop-off.</li><li>Improved the journeys, ran targeted campaigns and raised product issues with the developers.</li></ul></div><div><h4>Repeat orders and loyalty</h4><p>A rental business grows when customers come back for the next item.</p><ul><li>Studied how often customers order again and what brings them back.</li><li>Ran targeted repeat-order campaigns on WhatsApp, push and email.</li><li>Worked with the founder on a new loyalty programme that rewards customers at three points in their first six months.</li></ul></div><div><h4>Automatic payments</h4><p>Many customers paid their monthly rent by hand, which means more reminders and more late payments.</p><ul><li>Split customers into five groups by what was stopping them, and wrote a separate message for each.</li><li>Found that helping people whose setup had broken worked far better than persuading people who weren't interested.</li><li>Tracked adoption after launch and gave the founder a five-point action plan. The share of customers on automatic payments rose during the campaigns.</li></ul></div><div><h4>Failed order recovery</h4><p>Some customers reached the cart, checkout or payment page and then left. I went through each step as a customer to see why.</p><ul><li>Measured how many people moved from cart to checkout to payment, and where they dropped off.</li><li>Placed test orders on the website and the app, and listed bugs, unclear wording and pages that didn't build trust.</li><li>Worked with the developers on the fixes and improved the follow-up messages. In the following month, more customers came back to finish their order.</li></ul></div><div><h4>Partner network</h4><p>Property agents meet people who have just rented an empty home, so they are natural partners for furniture rental.</p><ul><li>Built a tool with Google Sheets, Apps Script and the Google Places API that finds agents city by city, removes duplicates and separates people from companies.</li><li>Added a second way to find agents, through social media and online rental communities.</li><li>Wrote the automatic messages for each stage, from joining and verification to first lead, first order and inactive partners.</li></ul></div><div><h4>AI voice agents and chatbots</h4><p>AI agents call customers and answer their questions. Checking and improving them was part of my daily work.</p><ul><li>Reviewed calls and chats for wrong answers, confusion and missed handovers to a person.</li><li>Rewrote scripts and instructions to make the agents clearer and more accurate.</li><li>Improved the AI replies on social media, including how negative comments are handled, and worked with the software vendor on platform issues.</li></ul></div><div><h4>Messaging cost control</h4><p>Every WhatsApp message has a price, and the cost of each customer journey wasn't visible.</p><ul><li>Introduced cost tracking for every journey, and agreed a monthly budget with the founder.</li><li>Reviewed each message and used the lower-cost category wherever its content qualified.</li></ul></div><div><h4>Warehouse technology</h4><p>The founder wanted better visibility of daily warehouse work and stock.</p><ul><li>Learned the daily tasks of the warehouses to define what the technology must do.</li><li>Researched and met vendors for AI camera monitoring and for barcode or RFID stock tracking, then shortlisted the best and collected quotes.</li><li>Recommended a trial before any purchase.</li></ul></div><p><strong>Tools:</strong> CRM and journey automation, Google Analytics 4, SQL, Metabase, Google Sheets, Apps Script, Claude</p></div></details>
+    <details class="job" open><summary><small>Aug to Oct 2026, alongside CityFurnish</small><h3>Sales Development Representative, DNote Arka</h3><p class="lead">DNote Arka is an AI workspace for startups. I worked on finding the right companies and starting the first conversation.</p><span class="open">Details</span></summary><div class="full"><div><h4>Account research</h4><p>Good outreach starts with knowing who the product really helps.</p><ul><li>Identified and prioritised startups that fit the product.</li><li>Matched decision-makers to the use cases most relevant to them.</li></ul></div><div><h4>Outreach</h4><p>I wrote to each company about its own situation instead of sending one message to everyone.</p><ul><li>Wrote outbound messages for each account.</li><li>Recorded what customers needed and managed the follow-ups.</li></ul></div></div></details>
+    <details class="job" open><summary><small>Apr to Jun 2026</small><h3>Software Engineer Intern, Tata Consultancy Services</h3><p class="lead">TCS is one of India's largest technology companies. I worked in an Agile team on an AI assistant and on automated testing.</p><span class="open">Details</span></summary><div class="full"><div><h4>AI career assistant</h4><p>The team wanted an assistant that answers from trusted documents instead of guessing.</p><ul><li>Developed it in Python with LangChain, ChromaDB, Ollama and FastAPI, using retrieval-augmented generation (RAG).</li><li>Documents are split and stored by meaning, so the assistant finds the right passage before it answers.</li></ul></div><div><h4>Test automation</h4><p>Checking a website by hand before every release is slow and easy to get wrong.</p><ul><li>Automated complete user journeys in the browser with TypeScript, Playwright and Cucumber.</li><li>Validated REST APIs and ran regression tests after changes.</li><li>Reproduced defects and tracked them in Jira until they were fixed.</li></ul></div></div></details>
+    <details class="job" open><summary><small>Sep to Dec 2024</small><h3>Software Engineer Intern, Solar Secure Solutions</h3><p class="lead">Full-stack development for an online shop, from customer login to order tracking.</p><span class="open">Details</span></summary><div class="full"><div><h4>What customers used</h4><ul><li>Developed sign-in, the product catalogue and the shopping cart.</li><li>Built the ordering flow and order tracking.</li></ul></div><div><h4>What ran behind it</h4><ul><li>Built the server and REST APIs with Python, Flask and SQL.</li><li>Connected them to a JavaScript front end.</li></ul></div></div></details>
+    <div class="job plain"><small>2022 to 2026</small><h3>B.Tech in Computer Science, VIT Bhopal University</h3><p>Four-year engineering degree, completed in October 2026. Tech Lead of the Software Development Club.</p></div>
   </div>
   <div class="kit"><h3>Core skills</h3>
-    <p><strong>AI and automation:</strong> n8n, Gemini, LangChain, LangGraph, RAG, scikit-learn, Claude, Cursor</p>
-    <p><strong>Engineering:</strong> Python, TypeScript, JavaScript, SQL, React, Node.js, FastAPI, Flask, PostgreSQL</p>
-    <p><strong>Growth and analytics:</strong> CRM campaigns, customer segmentation, lead research, GA4, Metabase</p>
-    <p><strong>Quality:</strong> Playwright, Cucumber, Postman, Git, Jira</p></div>
+    <p><strong>AI and automation:</strong> n8n, Gemini, Claude, LangChain, LangGraph, RAG, prompt design, AI evaluation</p>
+    <p><strong>Machine learning:</strong> PyTorch, ONNX Runtime, scikit-learn, transfer learning, computer vision</p>
+    <p><strong>Engineering:</strong> Python, TypeScript, JavaScript, SQL, React, Next.js, Node.js, FastAPI, Flask, PostgreSQL</p>
+    <p><strong>Growth and analytics:</strong> CRM campaigns, customer segmentation, lead research, A/B testing, GA4, Metabase</p>
+    <p><strong>Quality and delivery:</strong> Playwright, Cucumber, pytest, Postman, Git, GitHub Actions, Docker, Jira</p></div>
 </div></section>
 
 <section id="say"><div class="txt">
   <h2><span class="nm">Thank you for visiting.</span> Let's build something together</h2>
-  <p class="lead">I'm available full time from January 2027 for Founder's Office, growth, GTM and AI roles, and I'm open to relocating.</p>
+  <p class="lead">I'm available full time, immediately, for Founder's Office, growth, GTM and AI roles, and I'm open to relocating.</p>
   <a class="mail" href="mailto:anshuman.nayak7183@gmail.com">anshuman.nayak7183@gmail.com</a>
   <div class="row" style="justify-content:center"><button class="btn" id="copy" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/anshuman-anand-nayak-083761202/">LinkedIn</a><a class="btn" href="https://github.com/Anshuman7183">GitHub</a><a class="btn ghost" href="#top">Back to top</a></div>
   <p class="foot d3">Every shape on this site is made from the same 1,080 blocks.</p>
@@ -295,21 +388,23 @@ summary::-webkit-details-marker{display:none}
 
 <dialog id="quick" aria-labelledby="qname">
   <button type="button" class="btn ghost" id="qclose">Close</button>
-  <header><img src="photo.jpg" width="760" height="760" alt=""><div><h2 id="qname">Anshuman Nayak</h2><p>Computer Science graduate working across growth, operations and AI. Available full time from January 2027 and open to relocating.</p></div></header>
+  <header><img src="photo.jpg" width="760" height="760" alt=""><div><h2 id="qname">Anshuman Nayak</h2><p>Computer Science graduate working across growth, operations and AI. Available full time, immediately, and open to relocating.</p></div></header>
   <div class="cols">
     <div><h3>Experience</h3><ul>
-      <li><strong>Founder's Office Intern, CityFurnish (YC W19)</strong><span>Aug to Dec 2026. Growth campaigns, CRM automation and AI quality.</span></li>
+      <li><strong>Founder's Office Intern, CityFurnish (YC W19)</strong><span>Aug to Dec 2026. Operations, growth, partnerships and AI quality.</span></li>
       <li><strong>Sales Development Representative, DNote Arka</strong><span>Aug to Oct 2026. Account research and B2B outreach.</span></li>
       <li><strong>Software Engineer Intern, TCS</strong><span>Apr to Jun 2026. RAG assistant and test automation.</span></li>
       <li><strong>Software Engineer Intern, Solar Secure</strong><span>Sep to Dec 2024. Full-stack e-commerce development.</span></li></ul></div>
     <div><h3>Top projects</h3><ul>
-      <li><a href="https://anshuman7183.github.io/sifarish/">Sifarish (live)</a><span>Checks AI shopping advice. Only 15 of 104 recommendations held up against real shop pages.</span></li>
-      <li><a href="https://github.com/Anshuman7183/AI-Workflowops-Triage-System">AI Request Triage</a><span>Routes business requests with AI, fixed rules and a human fallback.</span></li>
-      <li><a href="https://buywise-web-staging.onrender.com">BUYWISE (live demo)</a><span>AI shopping assistant that understands English, Hindi and Hinglish, with 400+ automated tests.</span></li></ul></div>
+      <li><a href="https://anshuman7183.github.io/sifarish/">Sifarish (live)</a><span>Only 15 of 104 AI shopping tips held up against real shop pages.</span></li>
+      <li><a href="https://thermal-facial-emotion-detection.vercel.app">Thermal Emotion Detection (live)</a><span>76% right on people it had never seen. Guessing scores 34%.</span></li>
+      <li><a href="https://quiet-place-eight.vercel.app">Quiet Place (live)</a><span>Online library with 229,708 free books.</span></li>
+      <li><a href="https://anshuman7183.github.io/challan-lens/">Challan Lens (live)</a><span>Finds riders without a helmet, in the browser.</span></li>
+      <li><a href="#all" id="qall">See all 17 projects</a></li></ul></div>
     <div><h3>Skills</h3><ul>
       <li><strong>Growth and analytics</strong><span>CRM campaigns, segmentation, SQL, GA4, Metabase</span></li>
-      <li><strong>AI and automation</strong><span>LangChain, LangGraph, RAG, Gemini, n8n</span></li>
-      <li><strong>Engineering</strong><span>Python, TypeScript, React, Node.js, FastAPI</span></li>
+      <li><strong>AI and automation</strong><span>LangChain, LangGraph, RAG, Gemini, n8n, PyTorch</span></li>
+      <li><strong>Engineering</strong><span>Python, TypeScript, React, Next.js, Node.js, FastAPI</span></li>
       <li><strong>Education</strong><span>B.Tech in Computer Science, VIT Bhopal, 2026</span></li></ul></div>
   </div>
   <div class="row"><a class="btn" href="resume.pdf">Resume</a><a class="btn" href="mailto:anshuman.nayak7183@gmail.com">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/anshuman-anand-nayak-083761202/">LinkedIn</a><a class="btn ghost" href="https://github.com/Anshuman7183">GitHub</a></div>
@@ -342,6 +437,22 @@ const choose=(id,names,show)=>{const set=i=>{names.forEach((_,k)=>$(id+k).setAtt
 /* what 104 checked recommendations turned out to be, counted from the study's data */
 const cos=[['Usable',15,'were usable: on sale in India at about the price the AI gave.'],['Price was off',35,'were on sale, but at a different price.'],['Not on sale',16,'were real products that nobody could buy at the shops we checked.'],['Not found',29,"couldn't be found anywhere."]];let tall104=15;
 choose('cos',cos.map(c=>c[0]),i=>{tall104=cos[i][1];$('coN').textContent=tall104+' of 104';$('coT').textContent=cos[i][2]});
+/* thermal model: right answers per acted expression, from docs/RESULTS.md */
+const moods=[['Neutral','69%','of the neutral pictures were read correctly.'],['Happy','69%','of the happy pictures were read correctly.'],['Surprised','76%','of the surprised pictures were read correctly.']];let mood=0;
+choose('mood',moods.map(m=>m[0]),i=>{mood=i;$('moN').textContent=moods[i][1];$('moT').textContent=moods[i][2]});
+/* the library: how the books open */
+const libs=[['All books','229,708','free books to search, filter and keep on a shelf.'],['Own reader','About 55,000','Project Gutenberg books open in a reader made for this site, with four reading themes and a saved place.'],['Scans','About 151,000','scanned books open page by page in the Internet Archive reader, inside the site.'],['Link only','About 23,000','books don\'t pass the copyright rule, so the site only links to their source.']];let lib=0;
+choose('lib',libs.map(m=>m[0]),i=>{lib=i;$('liN').textContent=libs[i][1];$('liT').textContent=libs[i][2]});
+const hels=[['Current version',17,'helmets are wrongly flagged as missing by the current version.'],['First version',91,'helmets were wrongly flagged as missing by the first version.']];let wrong=17;
+choose('hel',hels.map(m=>m[0]),i=>{wrong=hels[i][1];$('heN').textContent=wrong+' of 652';$('heT').textContent=hels[i][2]});
+const naks=[['Sky','The app calculates where the Sun, Moon and planets stand at any moment, without a connection.'],['Birth chart','All 16 traditional charts are included. Tap a house to read what it means.'],['Calendar','Festivals and fasts in Odia, Hindi and English. This is January 2027, with three marked days raised.']];let nak=0;
+choose('nak',naks.map(m=>m[0]),i=>{nak=i;$('naT').textContent=naks[i][1]});
+/* the index of all projects */
+{const li=[...document.querySelectorAll('#index li')],ks=[['All',''],['AI apps','ai'],['Machine learning','ml'],['Full stack','full'],['Data and research','data'],['Automation and testing','auto'],['Mobile and plugins','app']],has=(e,k)=>!k||e.dataset.k.split(' ').includes(k);
+choose('skill',ks.map(([n,k])=>`${n} (${li.filter(e=>has(e,k)).length})`),i=>li.forEach(e=>{e.hidden=!has(e,ks[i][1])}))}
+/* phones start with the step lists closed, to keep the page short */
+if(innerWidth<=820)document.querySelectorAll('.how').forEach(e=>{e.open=false});
+$('qall').addEventListener('click',()=>$('quick').close());
 /* made-up laptops; ranks[i] is the place of each one */
 const laps=[['Laptop A','#2743f0','₹58,000'],['Laptop B','#ff5227','₹46,000'],['Laptop C','#2a1c17','₹52,000']];
 const pris=[['Speed',[[0,'Fastest of the three, but costs the most.'],[2,'Quick enough for coding, and lighter.'],[1,'Fine for browsing and documents.']]],
@@ -368,7 +479,7 @@ const prog=()=>{$('prog').style.transform=`scaleX(${scrollY/Math.max(1,document.
 const quick=$('quick');document.querySelectorAll('[data-quick]').forEach(b=>b.addEventListener('click',()=>{quick.showModal();quick.scrollTop=0}));
 $('qclose').addEventListener('click',()=>quick.close());if(location.hash==='#quick')quick.showModal();
 /* mark the current part of the page in the menu */
-{const part={projects:'projects',find:'projects',sort:'projects',pick:'projects',shrink:'projects',group:'projects',more:'projects',work:'work',say:'say'},links=[...document.querySelectorAll('#bar a[href^="#"]')];
+{const part={projects:'projects',find:'projects',heat:'projects',shelf:'projects',ride:'projects',star:'projects',sort:'projects',pick:'projects',shrink:'projects',group:'projects',more:'projects',work:'work',say:'say'},links=[...document.querySelectorAll('#bar a[href^="#"]')];
 const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.getAttribute('href')==='#'+part[e.target.id]?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'))}),{rootMargin:'-50% 0px -49% 0px'});
 document.querySelectorAll('section').forEach(e=>spy.observe(e))}
 
@@ -414,16 +525,44 @@ const words=(lines,sub,gap)=>{const p=[];let W=0;const H=lines.length*9+(lines.l
 const nameSet=(lines,tint)=>{const{p,W,H}=words(lines,1,1.6),L3=Math.ceil(N/p.length);return{w:W+1,h:H+2,a:make((a,o,i)=>{const q=p[i%p.length],l=Math.floor(i/p.length),k=rn[i%p.length][0],deep=Math.min(l,2);put(a,o,q[0],q[1],1-deep,l>2?.8:1,l>2?.8:1,l>2?.8:1,0,0,0,l?tint[0]:k<.07?tint[1]:k<.13?tint[2]:tint[0])})}};
 const arrow=[];for(let x=-6;x<=5;x++)for(let y=-5;y<=5;y++)if(x<0?Math.abs(y)<=2:Math.abs(y)<=5-x)arrow.push([x,y]);
 const grid=b=>{const g=b.split('|'),o=[];g.forEach((r,y)=>[...r].forEach((c,x)=>c!=='.'&&o.push([x-(r.length-1)/2,(g.length-1)/2-y,c])));return o};
-const pics=['CCCCCCC..|CCCCCCCC.|CKKKCCCCC|CCCCCCCCC|CKKKKKKKC|CCCCCCCCC|CKKKKKKKC|CCCCCCCCC|CKKKKCCCC|CCCCCCCCC|CCCCCCCCC','OOOOOOOOOOO|OOOCOOOOOOO|OOOCCCOOOOO|OOOCCCCCOOO|OOOCCCCCCCO|OOOCCCCCOOO|OOOCCCOOOOO|OOOCOOOOOOO|OOOOOOOOOOO','SSSSSSSSSSS|SSSSSSSSSSS|SSSSSSSSSKS|SSSSSSSSKKS|SSSSSSSKKSS|SKSSSSKKSSS|SKKSSKKSSSS|SSKKKKSSSSS|SSSKKSSSSSS|SSSSSSSSSSS|SSSSSSSSSSS'].map(grid);
-/* one picture per project: search, routing, shopping bag, chip, groups */
+const pics=['..C.C.C.C..|..C.C.C.C..|CCCCCCCCCCC|..CKKKKKC..|CCCKKKKKCCC|..CKKKKKC..|CCCKKKKKCCC|CCCCCCCCCCC|..C.C.C.C..|..C.C.C.C..','OOOOOOOOOOO|OOOCOOOOOOO|OOOCCCOOOOO|OOOCCCCCOOO|OOOCCCCCCCO|OOOCCCCCOOO|OOOCCCOOOOO|OOOCOOOOOOO|OOOOOOOOOOO','SSSSSSSSSSS|SSSSSSSSSSS|SSSSSSSSSKS|SSSSSSSSKKS|SSSSSSSKKSS|SKSSSSKKSSS|SKKSSKKSSSS|SSKKKKSSSSS|SSSKKSSSSSS|SSSSSSSSSSS|SSSSSSSSSSS'].map(grid);
+/* one picture per project: search, face, book, routing, helmet, shopping bag, star, chip, groups */
 const icons=[['cobalt','...........|...XXXX....|..X....X...|.X......X..|.X......X..|.X......X..|..X....X...|...XXXX....|.......XX..|........XX.|...........'],
- ['orange','...........|.......XX..|......XXXX.|.....X.XX..|....X......|.XXXXXXXXX.|....X......|.....X.XX..|......XXXX.|.......XX..|...........'],
+ ['orange','...XXXXX...|..XXXXXXX..|.XXXXXXXXX.|.XX..X..XX.|.XX..X..XX.|.XXXXXXXXX.|.XXXXXXXXX.|.XX.XXX.XX.|..XX...XX..|...XXXXX...|...........'],
+ ['ink','...........|.XXXX.XXXX.|.X..X.X..X.|.X..X.X..X.|.X..X.X..X.|.X..X.X..X.|.X..X.X..X.|.X..X.X..X.|.XXXX.XXXX.|.....X.....|...........'],
+ ['cobalt','...........|.......XX..|......XXXX.|.....X.XX..|....X......|.XXXXXXXXX.|....X......|.....X.XX..|......XXXX.|.......XX..|...........'],
+ ['orange','...........|...XXXXX...|..XXXXXXX..|.XXXXXXXXX.|.XXXXXXXXX.|.XXXX......|.XXXX......|.XXXXXXXXX.|.XXXXXXXXX.|..XXXX.....|...........'],
  ['ink','...........|....XXX....|...X...X...|...X...X...|.XXXXXXXXX.|.XXXXXXXXX.|.XXXXXXXXX.|.XXXXXXXXX.|.XXXXXXXXX.|.XXXXXXXXX.|...........'],
+ ['orange','.....X.....|.....X.....|.X..XXX..X.|..X.XXX.X..|...XXXXX...|XXXXXXXXXXX|...XXXXX...|..X.XXX.X..|.X..XXX..X.|.....X.....|.....X.....'],
  ['cobalt','...X.X.X...|...X.X.X...|..XXXXXXX..|XXX.....XXX|..X.XXX.X..|XXX.XXX.XXX|..X.XXX.X..|XXX.....XXX|..XXXXXXX..|...X.X.X...|...X.X.X...'],
  ['orange','...........|.XXX.......|.XXX...XX..|.XXX...XX..|...........|...........|......XXXX.|.XX...XXXX.|.XX...XXXX.|......XXXX.|...........']]
  .map(([c,g])=>{const p=grid(g.replace(/\./g,'_'));return make((a,o,i)=>{const q=p[i%121],l=Math.floor(i/121),d=Math.min(l,4),on=q[2]==='X',s=l>4?.8:.98;put(a,o,q[0],q[1],2-d*.98+(on&&!l?.75:0),s,s,s,0,0,0,on&&!l?col.white:col[c])})});
 /* piles for the customer page: how many of the 1,080 blocks each group gets */
 const share=[[805,272,3],[1073,0,7],[843,235,2]],base=[[-5.6,10,9],[5.4,6,6],[11.6,1,1]];
+/* a face of 30 x 36 blocks: heat gives the colour, shape gives the depth */
+const hot=[[0,'#2b1a4f'],[.3,'#6d1f86'],[.52,'#d0364c'],[.72,'#ff7a2b'],[.88,'#ffc04a'],[1,'#fff0b8']].map(([k,c])=>[k,C(c)]);
+const heatCol=h=>{h=Math.max(0,Math.min(1,h));let i=1;while(i<hot.length-1&&h>hot[i][0])i++;const[a,p]=hot[i-1],[b,q]=hot[i],u=(h-a)/(b-a);return[0,1,2].map(j=>p[j]+(q[j]-p[j])*u)};
+const bump=(x,y,cx,cy,sx,sy)=>Math.exp(-(((x-cx)/sx)**2+((y-cy)/sy)**2));
+const faces=[0,1,2].map(m=>Array.from({length:N},(_,i)=>{const x=i%30-14.5,y=17.5-Math.floor(i/30),ax=Math.abs(x),ry=y>0?15.6:16.6,q=(x/11.6)**2+(y/ry)**2;
+  if(q>1){const neck=ax<5.2&&y<-12;return neck?[.5,-1.6,1]:[.02,-3.5,0]}
+  let h=.86-.42*q*q+.08*bump(x,y,0,9,6,3)-.36*bump(x,y,0,-.5,2,3.4)+.12*bump(ax,y,3.2,3.4,1.4,1.2),z=Math.sqrt(1-q)*5.2+2*bump(x,y,0,-1,1.8,3.4);
+  if(y>12.2-ax*.18+Math.sin(x*1.7)*.4)h=.24;                                   /* hair stays cool */
+  const lift=m===2?2:m===1?.5:0,brow=Math.abs(y-(7.4+lift-(m===2?(ax-5.5)**2*.09:ax>6?(ax-6)*.35:0)))<.75&&ax>2.4&&ax<8.6;
+  const er=m===2?((ax-5.5)/2.2)**2+((y-3.5)/2.2)**2:((ax-5.3)/2.3)**2+((y-(m===1?3.6-(ax-5.3)**2*.16:3.4))/(m===1?.75:1.1))**2;
+  let mouth=false;if(m===0)mouth=ax<4.2&&Math.abs(y+8.5)<.6;if(m===1){const c=-9.8+x*x*.105;mouth=ax<6&&y<c+1.15+(ax<4.6?.7:0)&&y>c-.6}if(m===2)mouth=(x/2.7)**2+((y+9)/3.3)**2<1;
+  if(m===1)h+=.14*bump(ax,y,6.2,-3.2,2.4,2);
+  if(brow||er<1||mouth){h=.06;z-=.5}
+  return[h,z,1]}));
+/* 360 books: how each one opens on the site */
+const bookKind=(()=>{const k=[...Array(87).fill(1),...Array(237).fill(2),...Array(36).fill(3)];for(let i=359;i>0;i--){const j=Math.floor(rnd()*(i+1));[k[i],k[j]]=[k[j],k[i]]}return k})();
+const spine=[col.cobalt,col.ink,col.orange,col.sky,col.cream,col.ink,col.cobalt];
+/* 652 helmets in traffic, in an order that decides which ones were flagged */
+const flagged=(()=>{const k=Array.from({length:652},(_,i)=>i);for(let i=651;i>0;i--){const j=Math.floor(rnd()*(i+1));[k[i],k[j]]=[k[j],k[i]]}return k})();
+/* the three shapes of the astrology app: sky, birth chart, calendar */
+const chart=(()=>{const p=[],seen=new Set(),add=(x,y,c)=>{const k=x+','+y;if(!seen.has(k)){seen.add(k);p.push([x,y,c])}};const h=13;
+  for(let i=-h;i<=h;i++){add(i,h,0);add(i,-h,0);add(h,i,0);add(-h,i,0);add(i,i,0);add(i,-i,0)}
+  for(let i=0;i<=h;i++){add(i,h-i,0);add(-i,h-i,0);add(i,i-h,0);add(-i,i-h,0)}
+  for(let y=1;y<h;y++)for(let x=-h;x<=h;x++)if(Math.abs(x)<Math.min(y,h-y))add(x,y,1);return p})();
 /* the scenes, in page order */
 const wide=[.045,.955,.13,.56],right=[.52,.97,.14,.88],left=[.0,.47,.12,.88],phone=[.05,.95,.1,.49];
 const lightInk=[col.cream,col.orange,col.sky],named=nameSet(['ANSHUMAN'],lightInk),namedTall=nameSet(['ANSHU','MAN'],lightInk);
@@ -453,20 +592,40 @@ const scenes=[
     else if(i<720)a[o]=x1+(i%360)%8-3.5;
     else a[o]=x2+arrow[(i-720)%arrow.length][0]+.5+(still?0:.6*Math.sin(t*1.6))}}},
  {id:'projects',at:[.54,.95,.16,.86],rot:[.16,-.5],w:15,h:14,get:()=>{const s=scenes.find(x=>x.id==='projects');s.a=icons[icon];return s},a:icons[0],
-  live:(a,t)=>{if(!held&&!still){const n=Math.floor(t/2.8)%5;if(n!==icon)showIcon(n)}}},
+  live:(a,t)=>{if(!held&&!still){const n=Math.floor(t/2.4)%icons.length;if(n!==icon)showIcon(n)}}},
  {id:'find',at:right,rot:[.72,-.62],w:32,h:20,a:new Float32Array(N*K),
   live:(a,t)=>{for(let i=0;i<N;i++){const n=Math.floor(i/9),l=i%9,up=n<tall104,on=n<104?1:0,x=n%13,z=Math.floor(n/13);put(a,i*K,(x-6)*1.9,(up?l*(.62+.05*Math.sin(t*1.3+x*.6+z*.5)):l*.03)-1.6,(z-3.5)*1.9,1.35*on,(up?.6:.2)*on,1.35*on,0,0,0,up?(l===8?col.orange:col.cobalt):col.mist)}}},
+ {id:'heat',at:left,rot:[.06,.46],w:33,h:38,a:new Float32Array(N*K),
+  live:(a,t)=>{const f=faces[mood];for(let i=0;i<N;i++){const[h,z,on]=f[i],x=i%30-14.5,y=17.5-Math.floor(i/30),s=on?.98:.34,c=heatCol(h+(on&&h>.3&&!still?.035*Math.sin(t*1.7+x*.35+y*.22):0));put(a,i*K,x,y,z,s,s,on?1.5:s,0,0,0,c)}}},
+ {id:'shelf',at:right,rot:[.16,-.5],w:29,h:27,a:new Float32Array(N*K),
+  live:(a,t)=>{for(let i=0;i<N;i++){const o=i*K;if(i<720){const b=i%360,s=Math.floor(b/60),n=b%60,r=rn[b],hh=2.5+r[0]*.9,x=(n-29.5)*.44,y0=(2.5-s)*4.3-1.7,pick=lib>0&&bookKind[b]===lib,dim=lib>0&&!pick,z=pick?1.5+(still?0:.18*Math.sin(t*1.6+n*.3)):0,c=pick?col.orange:dim?col.mist:spine[Math.floor(r[1]*7)];
+     if(i<360)put(a,o,x,y0+hh/2,z,.45,hh/.92,2.6,0,0,0,c);else put(a,o,x,y0+hh*.72,z+1.22,.47,.3,.12,0,0,0,dim?col.white:c===col.cream?col.orange:col.cream)}
+    else{const m=i-720,s=m%6,n=Math.floor(m/6);put(a,o,(n-29.5)*.46,(2.5-s)*4.3-1.95,0,.52,.42,3.2,0,0,0,col.ink)}}}},
  {id:'sort',at:left,rot:[.3,.42],w:30,h:19,a:new Float32Array(N*K),
   live:(a,t)=>{for(let i=0;i<N;i++){const r=rn[i],lane=i%3,cell=Math.floor(i/3)%9;let u=(Math.floor(i/27)/40+t*.035)%1;const x=-16+u*32,mess=1-ease((x+15)/13),fan=ease((x-1)/6),fit=ease((x+3)/4),end=ease(u*14)*ease((1-u)*14),o=i*K;
     put(a,o,x+(r[3]-.5)*2.4*(1-fit),(r[0]-.5)*(2.2+9*mess)*(1-fit)+((cell%3-1)*.82+(1-lane)*5.2*fan)*fit,(r[1]-.5)*(2+7*mess)*(1-fit)+(Math.floor(cell/3)-1)*.82*fit,.74*end,.74*end,.74*end,(r[2]*6+t*.5)*(1-fit),(r[3]*6+t*.4)*(1-fit),r[0]*6*(1-fit),x<.4?col.white:[col.cobalt,col.orange,col.ink][lane])}}},
- {id:'pick',at:right,rot:[.5,-.6],w:25,h:21,a:new Float32Array(N*K),
+ {id:'ride',at:right,rot:[.78,-.5],w:39,h:22,a:new Float32Array(N*K),
+  live:(a,t)=>{for(let i=0;i<N;i++){const o=i*K;if(i<652){const lane=i%14,n=Math.floor(i/14),dir=lane<7?1:-1,sp=.012+.004*((lane*5)%7)/7,u=((n+rn[i][0]*.55)/47+(still?0:t*sp)*1)%1,x=(u-.5)*34*dir,e=ease(u*16)*ease((1-u)*16),bad=flagged[i]<wrong,z=(lane-6.5)*1.12+(lane<7?-.7:.7);
+     put(a,o,x,bad?1.05:.05,z,.5*e,(bad?2.1:.55)*e,.62*e,0,0,0,bad?col.orange:lane%3===1?col.sky:col.cream)}
+    else if(i<652+396){const m=i-652;put(a,o,(m%36-17.5)*.98,-.62,(Math.floor(m/36)-5)*1.66,1.06,.5,1.8,0,0,0,col.ink)}
+    else{const m=i-1048;put(a,o,(m-15.5)*1.1,-.3,0,.6,.16,.16,0,0,0,col.sun)}}}},
+ {id:'pick',at:left,rot:[.5,.6],w:28,h:22,a:new Float32Array(N*K),
   live:a=>{const tall=rank.map(k=>[13,9,6][k]),tot=28*9;for(let i=0;i<N;i++){const o=i*K;if(i<tot){let k=Math.floor(i/9),c=0;while(k>=tall[c]){k-=tall[c];c++}const m=i%9;put(a,o,[0,-5,5][c]+(m%3-1)*.96,k*.96-5.2,(Math.floor(m/3)-1)*.96+[0,1.5,1.5][c],.95,.95,.95,0,0,0,[col.cobalt,col.orange,col.ink][c])}else{const n=i-tot;put(a,o,(n%36-17.5)*.72,-6.2,(Math.floor(n/36)-11)*.72,.6,.4,.6,0,0,0,col.mist)}}}},
+ {id:'star',at:right,rot:[.2,-.4],w:34,h:32,a:new Float32Array(N*K),
+  live:(a,t)=>{for(let i=0;i<N;i++){const o=i*K;
+    if(nak===0){ /* twelve signs around the Sun, nine moving bodies */
+     if(i<624){const s=Math.floor(i/52),m=i%52,g=(s+(m%13+.5)/13*.9)/12*Math.PI*2+(still?0:t*.03),q=12.4+Math.floor(m/13)*.98;put(a,o,q*Math.cos(g),q*Math.sin(g),0,.6,.95,s%2?1:1.7,0,0,g+Math.PI/2+1.5708,s%2?col.cobalt:col.ink)}
+     else if(i<864){const m=i-624,y=1-(m+.5)/120,q=Math.sqrt(1-y*y),u=m*golden,k=m<240?1:0,yy=1-(m+.5)/120;put(a,o,2.7*q*Math.cos(u),2.7*yy,2.7*q*Math.sin(u),.6*k,.6*k,.6*k,0,-u,0,col.orange)}
+     else{const m=i-864,b=Math.floor(m/27),j=m%27,q=b<8?4.6+b*.88:0,g=b*2.3+(still?0:t*(.5-b*.045)),cx=q*Math.cos(g),cy=q*Math.sin(g);put(a,o,cx+(j%3-1)*.5,cy+(Math.floor(j/3)%3-1)*.5,1+(Math.floor(j/9)-1)*.5,.6,.6,.6,0,0,0,[col.sun,col.sky,col.pink,col.cobalt][b%4])}}
+    else if(nak===1){const p=chart[i%chart.length],l=Math.floor(i/chart.length),s=l<3?.98:.9;put(a,o,p[0]*1.12,p[1]*1.12,(p[2]?.9:0)-Math.min(l,2)*.98,s*1.12,s*1.12,s,0,0,0,p[2]?col.orange:col.ink)}
+    else{const d=i%31,l=Math.floor(i/31),slot=d+5,cx=(slot%7-3)*4.6,cy=(2.5-Math.floor(slot/7))*4.6,mark=[13,17,25].includes(d),sun=slot%7===0,q=l%16,z=Math.floor(l/16);
+     const k=l<32?1:0;put(a,o,cx+(q%4-1.5)*.98,cy+(Math.floor(q/4)-1.5)*.98,(mark?2.2:0)-z*.98+(mark&&!still?.3*Math.sin(t*2+d):0),k,k,k,0,0,0,mark?col.sun:sun?col.orange:col.cobalt)}}}},
  {id:'shrink',at:left,rot:[.42,.6],w:18,h:18,a:make((a,o,i)=>put(a,o,0,0,0,1,1,1,0,0,0,(i%12+Math.floor(i/12)%10+Math.floor(i/120))%7===0?col.cream:col.orange)),
   live:(a,t)=>{const k=edge;for(let i=0;i<N;i++){const o=i*K;a[o]=(i%12-5.5)*k;a[o+1]=(Math.floor(i/12)%10-4.5)*k;a[o+2]=(Math.floor(i/120)-4)*k;a[o+3]=a[o+4]=a[o+5]=k*.99}}},
  {id:'group',at:[.52,.94,.15,.88],rot:[.34,-.42],w:33,h:20,a:new Float32Array(N*K),
   live:a=>{const n=share[way];for(let i=0;i<N;i++){const g=i<n[0]?0:i<n[0]+n[1]?1:2,m=g===0?i:g===1?i-n[0]:i-n[0]-n[1],[x,w,d]=base[g],c=[col.cobalt,col.orange,col.ink][g];
     put(a,i*K,x+m%w-(w-1)/2,Math.floor(m/w/d)-6,Math.floor(m/w)%d-(d-1)/2,.97,.97,.97,0,0,0,c)}}},
- {id:'more',at:[.06,.94,.13,.5],rot:[.2,-.12],w:41,h:13,a:make((a,o,i)=>{const g=Math.floor(i/360),p=pics[g],m=i%360,q=p[m%p.length],z=Math.floor(m/p.length),front=z===0;put(a,o,q[0]+(g-1)*14,q[1],1-z*.98,.98,.98,.98,0,0,0,front&&q[2]==='K'?(g?col.white:col.cobalt):front&&q[2]==='C'?col.cream:[col.white,col.orange,col.cobalt][g])}),
+ {id:'more',at:[.06,.94,.13,.5],rot:[.2,-.12],w:41,h:13,a:make((a,o,i)=>{const g=Math.floor(i/360),p=pics[g],m=i%360,q=p[m%p.length],z=Math.floor(m/p.length),front=z===0;put(a,o,q[0]+(g-1)*14,q[1],1-z*.98,.98,.98,.98,0,0,0,front&&q[2]==='K'?(g?col.white:col.cobalt):front&&q[2]==='C'?(g?col.cream:col.ink):[col.ink,col.orange,col.cobalt][g])}),
   live:a=>{for(let g=0;g<3;g++){const x=over('more',g,41,.12);for(let m=0;m<360;m++)a[(g*360+m)*K]=x+pics[g][m%pics[g].length][0]}}},
  {id:'work',at:right,rot:[.5,-.55],w:32,h:23,a:make((a,o,i)=>{const s=Math.floor(i/270),m=i%270;put(a,o,(1.5-s)*6.4+(m%6-2.5),(1.5-s)*3.4+(Math.floor(m/54)-2),(Math.floor(m/6)%9-4),.98,.98,.98,0,0,0,col.grey)}),
   live:(a,t)=>{for(let i=0;i<N;i++){const s=Math.floor(i/270),on=s===job,c=on?col.orange:col.grey,o=i*K;a[o+1]=(1.5-s)*3.4+(Math.floor(i%270/54)-2)+(on?1:0);a[o+9]=c[0];a[o+10]=c[1];a[o+11]=c[2]}}},
@@ -487,7 +646,7 @@ let W,H,VW,tops=[],jobs=[];
 const measure=()=>{W=cv.clientWidth;H=cv.clientHeight;VW=VH*W/H;R.setPixelRatio(Math.min(devicePixelRatio||1,small()?1.6:1.8));R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
   tops=scenes.map(s=>$(s.id).getBoundingClientRect().top+scrollY);for(const id of['how','more'])cols[id]=[...document.querySelectorAll('#'+id+' .steps>div')].map(e=>{const r=e.getBoundingClientRect();return(r.left+r.right)/2});
   jobs=[...document.querySelectorAll('.job')].slice(0,4).map(e=>e.getBoundingClientRect().top+scrollY)};
-const pose=s=>{if(s.face){const r=$('face').getBoundingClientRect();return[((r.left+r.right)/2/W-.5)*VW,(.5-(r.top+r.bottom)/2/H)*VH,(r.width-6)/22*VH/H,0,0]}const d=s.get?s.get():s,r=small()?phone:s.at,lift=small()||s.id==='how'?(scrollY-tops[scenes.indexOf(s)])/H*VH:0,k=Math.min((r[1]-r[0])*VW/d.w,(r[3]-r[2])*VH/d.h);return[((r[0]+r[1])/2-.5)*VW,(.5-(r[2]+r[3])/2)*VH+lift,k,s.rot[0],s.rot[1]]};
+const pose=s=>{if(s.face){const r=$('face').getBoundingClientRect();return[((r.left+r.right)/2/W-.5)*VW,(.5-(r.top+r.bottom)/2/H)*VH,(r.width-6)/22*VH/H,0,0]}const d=s.get?s.get():s,r=small()?phone:s.at,lift=small()||s.id==='how'||s.id==='more'?(scrollY-tops[scenes.indexOf(s)])/H*VH:0,k=Math.min((r[1]-r[0])*VW/d.w,(r[3]-r[2])*VH/d.h);return[((r[0]+r[1])/2-.5)*VW,(.5-(r[2]+r[3])/2)*VH+lift,k,s.rot[0],s.rot[1]]};
 const arr=s=>s.get?s.get().a:s.a;
 
 /* pointer pushes blocks away */
@@ -516,7 +675,7 @@ const draw=ms=>{
   tilt[0]+=((Math.abs(ptr.x)<=1?ptr.x:0)*.12-tilt[0])*.06;tilt[1]+=((Math.abs(ptr.y)<=1?ptr.y:0)*.07-tilt[1])*.06;
   G.position.set(mix(0),mix(1),0);G.scale.setScalar(mix(2));const sq=1-(A.face?1-e:B.face?e:0);G.rotation.set(mix(3)-tilt[1]*sq,mix(4)+(tilt[0]+(still?0:Math.sin(clock*.5)*.03))*sq,0);G.updateMatrixWorld();
   ray.setFromCamera(ptr,cam);inv.copy(G.matrixWorld).invert();ro.copy(ray.ray.origin).applyMatrix4(inv);rd.copy(ray.ray.direction).transformDirection(inv);
-  heat*=.985;const reachIn=1.5/mix(2),push=still?0:Math.min(1,heat*1.4)*reachIn*1.5,flow=(A.id==='sort'&&!p);
+  heat*=.985;const reachIn=1.5/mix(2),push=still?0:Math.min(1,heat*1.4)*reachIn*1.5,flow=((A.id==='sort'||A.id==='ride')&&!p);
   for(let i=0;i<N;i++){
     const o=i*K,r=rn[i],q=p?ease(p*1.7-r[3]*.7):0,arc=Math.sin(q*Math.PI),g=still||first&&still?1:1-Math.exp(-dt*(5+r[0]*9)*(.12+.88*intro));
     let x=a[o]+(b[o]-a[o])*q+(r[0]-.5)*13*arc,y=a[o+1]+(b[o+1]-a[o+1])*q+(r[1]-.5)*11*arc,z=a[o+2]+(b[o+2]-a[o+2])*q+(r[2]*9)*arc;
@@ -544,7 +703,7 @@ let busy=false;
 const loop=ms=>{if(document.hidden){busy=false;return}if(quick.open)last=ms;else draw(ms);requestAnimationFrame(loop)};
 const wake=()=>{if(!busy&&!document.hidden){busy=true;last=performance.now();requestAnimationFrame(loop)}};
 measure();const box=new ResizeObserver(measure);box.observe(document.body);addEventListener('resize',measure);
-if(still){const one=()=>requestAnimationFrame(draw);one();new ResizeObserver(one).observe(document.body);addEventListener('scroll',one,{passive:true});addEventListener('resize',one);document.querySelectorAll('.try').forEach(e=>e.addEventListener('click',one))}
+if(still){const one=()=>requestAnimationFrame(draw);one();new ResizeObserver(one).observe(document.body);addEventListener('scroll',one,{passive:true});addEventListener('resize',one);document.querySelectorAll('.try').forEach(e=>e.addEventListener('click',()=>setTimeout(one,0)))}
 else{wake();document.addEventListener('visibilitychange',wake)}
 cv.addEventListener('webglcontextlost',()=>document.body.classList.add('flat'));
 };
